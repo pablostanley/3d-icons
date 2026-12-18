@@ -1,3 +1,4 @@
 zips/
 .vercel
 .DS_Store
+.env*
