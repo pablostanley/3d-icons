@@ -1,0 +1,1412 @@
+{
+ "views": [
+  {
+   "id": "front",
+   "title": "Front"
+  },
+  {
+   "id": "left",
+   "title": "3/4 L"
+  },
+  {
+   "id": "right",
+   "title": "3/4 R"
+  },
+  {
+   "id": "iso-left",
+   "title": "Isometric L"
+  },
+  {
+   "id": "iso-right",
+   "title": "Isometric R"
+  }
+ ],
+ "sizes": [
+  64,
+  128,
+  256,
+  512,
+  1024
+ ],
+ "title": "Puffy 3D icons for your site: free PNG, GIF and 3D files",
+ "tail": "free PNG, GIF and 3D files",
+ "icons": [
+  {
+   "id": "home",
+   "title": "Home",
+   "tags": "house main start building",
+   "look": "a yellow house with a red roof, a chimney, a door and a round window",
+   "move": "It crouches and hops.",
+   "files": {
+    "glb": 1311400,
+    "blend": 1462592,
+    "fbx": 1241820,
+    "usdz": 2239602,
+    "stl": 3646684
+   },
+   "anim": {
+    "front": {
+     "webp": 491594,
+     "gif": 808391,
+     "webm": 286375
+    },
+    "left": {
+     "webp": 485334,
+     "gif": 804730,
+     "webm": 270614
+    },
+    "right": {
+     "webp": 480464,
+     "gif": 749468,
+     "webm": 272508
+    },
+    "iso-left": {
+     "webp": 476280,
+     "gif": 817181,
+     "webm": 261277
+    },
+    "iso-right": {
+     "webp": 463456,
+     "gif": 698156,
+     "webm": 261143
+    }
+   }
+  },
+  {
+   "id": "search",
+   "title": "Search",
+   "tags": "find magnifier look zoom",
+   "look": "a blue magnifying glass with an orange handle",
+   "move": "It circles around, looking.",
+   "files": {
+    "glb": 613964,
+    "blend": 867804,
+    "fbx": 753676,
+    "usdz": 1054232,
+    "stl": 1673284
+   },
+   "anim": {
+    "front": {
+     "webp": 558896,
+     "gif": 774035,
+     "webm": 295749
+    },
+    "left": {
+     "webp": 480850,
+     "gif": 668267,
+     "webm": 260559
+    },
+    "right": {
+     "webp": 550472,
+     "gif": 793412,
+     "webm": 288203
+    },
+    "iso-left": {
+     "webp": 445158,
+     "gif": 590119,
+     "webm": 242474
+    },
+    "iso-right": {
+     "webp": 601056,
+     "gif": 897530,
+     "webm": 307302
+    }
+   }
+  },
+  {
+   "id": "user",
+   "title": "User",
+   "tags": "person account profile people avatar",
+   "look": "a person with a yellow head and a purple body",
+   "move": "It hops and tilts its head.",
+   "files": {
+    "glb": 564652,
+    "blend": 814627,
+    "fbx": 666604,
+    "usdz": 969342,
+    "stl": 1542884
+   },
+   "anim": {
+    "front": {
+     "webp": 394118,
+     "gif": 734639,
+     "webm": 252980
+    },
+    "left": {
+     "webp": 380782,
+     "gif": 687431,
+     "webm": 235296
+    },
+    "right": {
+     "webp": 379056,
+     "gif": 680417,
+     "webm": 235020
+    },
+    "iso-left": {
+     "webp": 381856,
+     "gif": 723106,
+     "webm": 226670
+    },
+    "iso-right": {
+     "webp": 387470,
+     "gif": 717396,
+     "webm": 228669
+    }
+   }
+  },
+  {
+   "id": "settings",
+   "title": "Settings",
+   "tags": "gear cog preferences options",
+   "look": "a teal gear with a yellow center",
+   "move": "It makes one full turn.",
+   "files": {
+    "glb": 1034960,
+    "blend": 1387776,
+    "fbx": 1144940,
+    "usdz": 1778579,
+    "stl": 2860484
+   },
+   "anim": {
+    "front": {
+     "webp": 960934,
+     "gif": 1581286,
+     "webm": 562457
+    },
+    "left": {
+     "webp": 845658,
+     "gif": 1562147,
+     "webm": 495279
+    },
+    "right": {
+     "webp": 849694,
+     "gif": 1526309,
+     "webm": 498683
+    },
+    "iso-left": {
+     "webp": 754972,
+     "gif": 1486673,
+     "webm": 454381
+    },
+    "iso-right": {
+     "webp": 754558,
+     "gif": 1473383,
+     "webm": 453025
+    }
+   }
+  },
+  {
+   "id": "bell",
+   "title": "Bell",
+   "tags": "notification alert ring alarm",
+   "look": "a yellow bell with a red clapper",
+   "move": "It swings from side to side.",
+   "files": {
+    "glb": 855912,
+    "blend": 1254322,
+    "fbx": 1056444,
+    "usdz": 1495942,
+    "stl": 2351884
+   },
+   "anim": {
+    "front": {
+     "webp": 555704,
+     "gif": 781506,
+     "webm": 295556
+    },
+    "left": {
+     "webp": 555492,
+     "gif": 895765,
+     "webm": 289182
+    },
+    "right": {
+     "webp": 523008,
+     "gif": 826910,
+     "webm": 293568
+    },
+    "iso-left": {
+     "webp": 562448,
+     "gif": 1069657,
+     "webm": 284070
+    },
+    "iso-right": {
+     "webp": 535856,
+     "gif": 950171,
+     "webm": 271031
+    }
+   }
+  },
+  {
+   "id": "mail",
+   "title": "Mail",
+   "tags": "email envelope letter message contact",
+   "look": "a blue envelope with a red seal and a letter inside",
+   "move": "It opens and the letter slides out.",
+   "files": {
+    "glb": 1466212,
+    "blend": 1411662,
+    "fbx": 1196556,
+    "usdz": 2462749,
+    "stl": 4015884
+   },
+   "anim": {
+    "front": {
+     "webp": 438812,
+     "gif": 1301599,
+     "webm": 242511
+    },
+    "left": {
+     "webp": 474202,
+     "gif": 1180078,
+     "webm": 239325
+    },
+    "right": {
+     "webp": 477412,
+     "gif": 1130969,
+     "webm": 243010
+    },
+    "iso-left": {
+     "webp": 463546,
+     "gif": 1123341,
+     "webm": 240203
+    },
+    "iso-right": {
+     "webp": 507826,
+     "gif": 1120126,
+     "webm": 252331
+    }
+   }
+  },
+  {
+   "id": "chat",
+   "title": "Chat",
+   "tags": "message bubble comment talk support",
+   "look": "a green speech bubble with three dots, and a blue one behind",
+   "move": "The dots bounce one after another.",
+   "files": {
+    "glb": 382764,
+    "blend": 549028,
+    "fbx": 489484,
+    "usdz": 676859,
+    "stl": 1079884
+   },
+   "anim": {
+    "front": {
+     "webp": 98128,
+     "gif": 607164,
+     "webm": 57222
+    },
+    "left": {
+     "webp": 98588,
+     "gif": 592998,
+     "webm": 59318
+    },
+    "right": {
+     "webp": 98604,
+     "gif": 583407,
+     "webm": 58486
+    },
+    "iso-left": {
+     "webp": 103556,
+     "gif": 614396,
+     "webm": 61467
+    },
+    "iso-right": {
+     "webp": 85890,
+     "gif": 454443,
+     "webm": 51135
+    }
+   }
+  },
+  {
+   "id": "heart",
+   "title": "Heart",
+   "tags": "love like favorite",
+   "look": "a puffy red heart on a pink edge, with a white shine",
+   "move": "It beats twice.",
+   "files": {
+    "glb": 821280,
+    "blend": 1042135,
+    "fbx": 831052,
+    "usdz": 1405245,
+    "stl": 2264284
+   },
+   "anim": {
+    "front": {
+     "webp": 339772,
+     "gif": 682482,
+     "webm": 191120
+    },
+    "left": {
+     "webp": 360576,
+     "gif": 749781,
+     "webm": 200416
+    },
+    "right": {
+     "webp": 365200,
+     "gif": 727282,
+     "webm": 200778
+    },
+    "iso-left": {
+     "webp": 325748,
+     "gif": 665982,
+     "webm": 182805
+    },
+    "iso-right": {
+     "webp": 340456,
+     "gif": 666715,
+     "webm": 185674
+    }
+   }
+  },
+  {
+   "id": "star",
+   "title": "Star",
+   "tags": "favorite rating review",
+   "look": "a puffy yellow star with an orange edge",
+   "move": "It jumps and spins.",
+   "files": {
+    "glb": 762808,
+    "blend": 976538,
+    "fbx": 786044,
+    "usdz": 1307108,
+    "stl": 2097084
+   },
+   "anim": {
+    "front": {
+     "webp": 450574,
+     "gif": 800541,
+     "webm": 303101
+    },
+    "left": {
+     "webp": 403738,
+     "gif": 707517,
+     "webm": 283528
+    },
+    "right": {
+     "webp": 414834,
+     "gif": 724262,
+     "webm": 284144
+    },
+    "iso-left": {
+     "webp": 402030,
+     "gif": 737101,
+     "webm": 290996
+    },
+    "iso-right": {
+     "webp": 419038,
+     "gif": 753331,
+     "webm": 296158
+    }
+   }
+  },
+  {
+   "id": "bookmark",
+   "title": "Bookmark",
+   "tags": "save ribbon later",
+   "look": "a pink ribbon with stitches and a yellow star",
+   "move": "It sways like cloth.",
+   "files": {
+    "glb": 770416,
+    "blend": 1103363,
+    "fbx": 917836,
+    "usdz": 1328685,
+    "stl": 2115084
+   },
+   "anim": {
+    "front": {
+     "webp": 447974,
+     "gif": 966974,
+     "webm": 180180
+    },
+    "left": {
+     "webp": 435302,
+     "gif": 860388,
+     "webm": 203350
+    },
+    "right": {
+     "webp": 433802,
+     "gif": 863953,
+     "webm": 200033
+    },
+    "iso-left": {
+     "webp": 403232,
+     "gif": 772305,
+     "webm": 196336
+    },
+    "iso-right": {
+     "webp": 408654,
+     "gif": 753872,
+     "webm": 197189
+    }
+   }
+  },
+  {
+   "id": "calendar",
+   "title": "Calendar",
+   "tags": "date event schedule day",
+   "look": "a red calendar with two rings and one day in blue",
+   "move": "The days ripple and the blue one pops.",
+   "files": {
+    "glb": 1026564,
+    "blend": 835450,
+    "fbx": 1127916,
+    "usdz": 1372738,
+    "stl": 3080484
+   },
+   "anim": {
+    "front": {
+     "webp": 123386,
+     "gif": 854919,
+     "webm": 79681
+    },
+    "left": {
+     "webp": 152038,
+     "gif": 824843,
+     "webm": 88334
+    },
+    "right": {
+     "webp": 158544,
+     "gif": 792092,
+     "webm": 86640
+    },
+    "iso-left": {
+     "webp": 141686,
+     "gif": 698579,
+     "webm": 81877
+    },
+    "iso-right": {
+     "webp": 156498,
+     "gif": 686227,
+     "webm": 85699
+    }
+   }
+  },
+  {
+   "id": "clock",
+   "title": "Clock",
+   "tags": "time alarm hour watch",
+   "look": "a teal alarm clock with two yellow bells",
+   "move": "The hand goes around to 12 and it rings.",
+   "files": {
+    "glb": 1522536,
+    "blend": 1768003,
+    "fbx": 1525180,
+    "usdz": 2603795,
+    "stl": 4187484
+   },
+   "anim": {
+    "front": {
+     "webp": 665740,
+     "gif": 1551414,
+     "webm": 392868
+    },
+    "left": {
+     "webp": 575064,
+     "gif": 1378355,
+     "webm": 328619
+    },
+    "right": {
+     "webp": 570684,
+     "gif": 1353147,
+     "webm": 326288
+    },
+    "iso-left": {
+     "webp": 505544,
+     "gif": 1208318,
+     "webm": 284979
+    },
+    "iso-right": {
+     "webp": 505802,
+     "gif": 1187318,
+     "webm": 283270
+    }
+   }
+  },
+  {
+   "id": "camera",
+   "title": "Camera",
+   "tags": "photo picture shoot",
+   "look": "a blue and cream camera with a big lens",
+   "move": "The lens grows out and the flash goes off.",
+   "files": {
+    "glb": 1453744,
+    "blend": 1573140,
+    "fbx": 1419932,
+    "usdz": 2460598,
+    "stl": 4006084
+   },
+   "anim": {
+    "front": {
+     "webp": 325430,
+     "gif": 903664,
+     "webm": 158644
+    },
+    "left": {
+     "webp": 322704,
+     "gif": 1025242,
+     "webm": 158255
+    },
+    "right": {
+     "webp": 321038,
+     "gif": 971344,
+     "webm": 158346
+    },
+    "iso-left": {
+     "webp": 307792,
+     "gif": 1065242,
+     "webm": 154716
+    },
+    "iso-right": {
+     "webp": 314732,
+     "gif": 1029773,
+     "webm": 159271
+    }
+   }
+  },
+  {
+   "id": "image",
+   "title": "Image",
+   "tags": "picture photo gallery landscape",
+   "look": "a framed picture of green hills and a sun",
+   "move": "The sun sets behind the hills and comes back.",
+   "files": {
+    "glb": 1304140,
+    "blend": 1275868,
+    "fbx": 1018716,
+    "usdz": 2192224,
+    "stl": 3586484
+   },
+   "anim": {
+    "front": {
+     "webp": 148802,
+     "gif": 1041894,
+     "webm": 60001
+    },
+    "left": {
+     "webp": 176112,
+     "gif": 1140192,
+     "webm": 71873
+    },
+    "right": {
+     "webp": 178786,
+     "gif": 1116157,
+     "webm": 72999
+    },
+    "iso-left": {
+     "webp": 172648,
+     "gif": 854198,
+     "webm": 61604
+    },
+    "iso-right": {
+     "webp": 171164,
+     "gif": 856041,
+     "webm": 65904
+    }
+   }
+  },
+  {
+   "id": "play",
+   "title": "Play",
+   "tags": "video start button media",
+   "look": "a round purple button with a white triangle",
+   "move": "It presses in, like a real button.",
+   "files": {
+    "glb": 1129888,
+    "blend": 1476011,
+    "fbx": 1241868,
+    "usdz": 1939866,
+    "stl": 3118484
+   },
+   "anim": {
+    "front": {
+     "webp": 518212,
+     "gif": 1073860,
+     "webm": 241884
+    },
+    "left": {
+     "webp": 471918,
+     "gif": 977792,
+     "webm": 226196
+    },
+    "right": {
+     "webp": 475664,
+     "gif": 969418,
+     "webm": 223526
+    },
+    "iso-left": {
+     "webp": 424874,
+     "gif": 876705,
+     "webm": 212256
+    },
+    "iso-right": {
+     "webp": 439018,
+     "gif": 874411,
+     "webm": 208835
+    }
+   }
+  },
+  {
+   "id": "download",
+   "title": "Download",
+   "tags": "arrow save get tray",
+   "look": "a green arrow going into a blue tray",
+   "move": "The arrow lifts and drops into the tray.",
+   "files": {
+    "glb": 684428,
+    "blend": 735255,
+    "fbx": 556428,
+    "usdz": 1152535,
+    "stl": 1879284
+   },
+   "anim": {
+    "front": {
+     "webp": 234406,
+     "gif": 503743,
+     "webm": 153384
+    },
+    "left": {
+     "webp": 251378,
+     "gif": 536143,
+     "webm": 142246
+    },
+    "right": {
+     "webp": 249110,
+     "gif": 512539,
+     "webm": 142691
+    },
+    "iso-left": {
+     "webp": 219402,
+     "gif": 548994,
+     "webm": 124915
+    },
+    "iso-right": {
+     "webp": 219778,
+     "gif": 546163,
+     "webm": 124269
+    }
+   }
+  },
+  {
+   "id": "lock",
+   "title": "Lock",
+   "tags": "secure password private padlock",
+   "look": "a yellow padlock with a keyhole",
+   "move": "It unlocks, swings open and closes again.",
+   "files": {
+    "glb": 979392,
+    "blend": 1259001,
+    "fbx": 1079468,
+    "usdz": 1670471,
+    "stl": 2685484
+   },
+   "anim": {
+    "front": {
+     "webp": 314702,
+     "gif": 807949,
+     "webm": 194689
+    },
+    "left": {
+     "webp": 326178,
+     "gif": 743652,
+     "webm": 190314
+    },
+    "right": {
+     "webp": 314928,
+     "gif": 726160,
+     "webm": 189652
+    },
+    "iso-left": {
+     "webp": 326164,
+     "gif": 768712,
+     "webm": 183660
+    },
+    "iso-right": {
+     "webp": 306452,
+     "gif": 746954,
+     "webm": 180796
+    }
+   }
+  },
+  {
+   "id": "rocket",
+   "title": "Rocket",
+   "tags": "launch startup ship space",
+   "look": "a cream rocket with a red nose, red fins and a round window",
+   "move": "It flies up and its flame grows.",
+   "files": {
+    "glb": 1105664,
+    "blend": 1503180,
+    "fbx": 1351532,
+    "usdz": 1914343,
+    "stl": 3026084
+   },
+   "anim": {
+    "front": {
+     "webp": 633192,
+     "gif": 765258,
+     "webm": 326340
+    },
+    "left": {
+     "webp": 639798,
+     "gif": 816162,
+     "webm": 321962
+    },
+    "right": {
+     "webp": 548768,
+     "gif": 673416,
+     "webm": 277585
+    },
+    "iso-left": {
+     "webp": 660950,
+     "gif": 931795,
+     "webm": 303865
+    },
+    "iso-right": {
+     "webp": 487392,
+     "gif": 618213,
+     "webm": 257896
+    }
+   }
+  },
+  {
+   "id": "shield",
+   "title": "Shield",
+   "tags": "security safe protect check",
+   "look": "a blue shield with a white check",
+   "move": "The check draws itself.",
+   "files": {
+    "glb": 1482072,
+    "blend": 1865931,
+    "fbx": 1562252,
+    "usdz": 2518499,
+    "stl": 4075284
+   },
+   "anim": {
+    "front": {
+     "webp": 462784,
+     "gif": 1336165,
+     "webm": 195472
+    },
+    "left": {
+     "webp": 439958,
+     "gif": 1259839,
+     "webm": 200005
+    },
+    "right": {
+     "webp": 444420,
+     "gif": 1191887,
+     "webm": 200974
+    },
+    "iso-left": {
+     "webp": 399722,
+     "gif": 1138421,
+     "webm": 188237
+    },
+    "iso-right": {
+     "webp": 403782,
+     "gif": 1123331,
+     "webm": 186893
+    }
+   }
+  },
+  {
+   "id": "bag",
+   "title": "Shopping bag",
+   "tags": "shopping shop buy store cart",
+   "look": "a pink shopping bag with a white heart and a small yellow tag",
+   "move": "It hops.",
+   "files": {
+    "glb": 1302368,
+    "blend": 1528369,
+    "fbx": 1336252,
+    "usdz": 2215183,
+    "stl": 3582884
+   },
+   "anim": {
+    "front": {
+     "webp": 379612,
+     "gif": 670129,
+     "webm": 256514
+    },
+    "left": {
+     "webp": 429622,
+     "gif": 701007,
+     "webm": 282249
+    },
+    "right": {
+     "webp": 433794,
+     "gif": 685957,
+     "webm": 284442
+    },
+    "iso-left": {
+     "webp": 434280,
+     "gif": 714882,
+     "webm": 263150
+    },
+    "iso-right": {
+     "webp": 450600,
+     "gif": 722365,
+     "webm": 268271
+    }
+   }
+  },
+  {
+   "id": "card",
+   "title": "Card",
+   "tags": "credit payment pay bank money",
+   "look": "a teal credit card with a chip",
+   "move": "It spins once.",
+   "files": {
+    "glb": 842576,
+    "blend": 1039158,
+    "fbx": 922700,
+    "usdz": 1447565,
+    "stl": 2348484
+   },
+   "anim": {
+    "front": {
+     "webp": 413500,
+     "gif": 754739,
+     "webm": 286200
+    },
+    "left": {
+     "webp": 373148,
+     "gif": 711800,
+     "webm": 280906
+    },
+    "right": {
+     "webp": 401714,
+     "gif": 705393,
+     "webm": 296415
+    },
+    "iso-left": {
+     "webp": 376114,
+     "gif": 659430,
+     "webm": 305971
+    },
+    "iso-right": {
+     "webp": 394702,
+     "gif": 657905,
+     "webm": 315524
+    }
+   }
+  },
+  {
+   "id": "gift",
+   "title": "Gift",
+   "tags": "present box surprise birthday",
+   "look": "a red box with a yellow ribbon and bow",
+   "move": "It shakes and the lid opens.",
+   "files": {
+    "glb": 1559988,
+    "blend": 1580134,
+    "fbx": 1316236,
+    "usdz": 2616474,
+    "stl": 4287684
+   },
+   "anim": {
+    "front": {
+     "webp": 454536,
+     "gif": 930330,
+     "webm": 323660
+    },
+    "left": {
+     "webp": 549094,
+     "gif": 961316,
+     "webm": 345312
+    },
+    "right": {
+     "webp": 546836,
+     "gif": 945265,
+     "webm": 344501
+    },
+    "iso-left": {
+     "webp": 520712,
+     "gif": 936008,
+     "webm": 307182
+    },
+    "iso-right": {
+     "webp": 519800,
+     "gif": 924440,
+     "webm": 306267
+    }
+   }
+  },
+  {
+   "id": "pin",
+   "title": "Location",
+   "tags": "location map place marker",
+   "look": "a red map pin on a small green map",
+   "move": "It hops off the map.",
+   "files": {
+    "glb": 729620,
+    "blend": 914451,
+    "fbx": 812588,
+    "usdz": 1236293,
+    "stl": 1995884
+   },
+   "anim": {
+    "front": {
+     "webp": 348646,
+     "gif": 483065,
+     "webm": 220794
+    },
+    "left": {
+     "webp": 366866,
+     "gif": 478411,
+     "webm": 227079
+    },
+    "right": {
+     "webp": 357218,
+     "gif": 473592,
+     "webm": 222256
+    },
+    "iso-left": {
+     "webp": 364858,
+     "gif": 514170,
+     "webm": 223581
+    },
+    "iso-right": {
+     "webp": 353750,
+     "gif": 515405,
+     "webm": 218354
+    }
+   }
+  },
+  {
+   "id": "globe",
+   "title": "Globe",
+   "tags": "world earth web international",
+   "look": "a small world on an orange stand",
+   "move": "It turns once.",
+   "files": {
+    "glb": 814744,
+    "blend": 1129733,
+    "fbx": 1001020,
+    "usdz": 1419487,
+    "stl": 2254284
+   },
+   "anim": {
+    "front": {
+     "webp": 777080,
+     "gif": 1196891,
+     "webm": 267368
+    },
+    "left": {
+     "webp": 648058,
+     "gif": 1164916,
+     "webm": 219462
+    },
+    "right": {
+     "webp": 659526,
+     "gif": 1209062,
+     "webm": 238242
+    },
+    "iso-left": {
+     "webp": 654602,
+     "gif": 1198263,
+     "webm": 238613
+    },
+    "iso-right": {
+     "webp": 754264,
+     "gif": 1347837,
+     "webm": 269392
+    }
+   }
+  },
+  {
+   "id": "cloud",
+   "title": "Cloud",
+   "tags": "weather sky storage upload",
+   "look": "a blue cloud with a small white one in front",
+   "move": "The two clouds drift.",
+   "files": {
+    "glb": 325312,
+    "blend": 522230,
+    "fbx": 413516,
+    "usdz": 563221,
+    "stl": 879284
+   },
+   "anim": {
+    "front": {
+     "webp": 535496,
+     "gif": 1105594,
+     "webm": 332914
+    },
+    "left": {
+     "webp": 687850,
+     "gif": 1525910,
+     "webm": 404741
+    },
+    "right": {
+     "webp": 564844,
+     "gif": 1221943,
+     "webm": 348267
+    },
+    "iso-left": {
+     "webp": 711702,
+     "gif": 1652797,
+     "webm": 417681
+    },
+    "iso-right": {
+     "webp": 608392,
+     "gif": 1395870,
+     "webm": 372500
+    }
+   }
+  },
+  {
+   "id": "folder",
+   "title": "Folder",
+   "tags": "files directory open",
+   "look": "a yellow folder with paper inside",
+   "move": "It opens and the paper rises.",
+   "files": {
+    "glb": 1390564,
+    "blend": 1198526,
+    "fbx": 945884,
+    "usdz": 2327595,
+    "stl": 3834484
+   },
+   "anim": {
+    "front": {
+     "webp": 229784,
+     "gif": 807398,
+     "webm": 155508
+    },
+    "left": {
+     "webp": 300228,
+     "gif": 845496,
+     "webm": 157206
+    },
+    "right": {
+     "webp": 331038,
+     "gif": 799380,
+     "webm": 161534
+    },
+    "iso-left": {
+     "webp": 358876,
+     "gif": 811427,
+     "webm": 162630
+    },
+    "iso-right": {
+     "webp": 429860,
+     "gif": 840094,
+     "webm": 182880
+    }
+   }
+  },
+  {
+   "id": "document",
+   "title": "Document",
+   "tags": "file page paper text",
+   "look": "a white page with a folded corner and lines of text",
+   "move": "The lines draw one by one.",
+   "files": {
+    "glb": 789720,
+    "blend": 834322,
+    "fbx": 798284,
+    "usdz": 1292204,
+    "stl": 2241084
+   },
+   "anim": {
+    "front": {
+     "webp": 115502,
+     "gif": 1115499,
+     "webm": 50064
+    },
+    "left": {
+     "webp": 128544,
+     "gif": 979258,
+     "webm": 58263
+    },
+    "right": {
+     "webp": 132184,
+     "gif": 1015362,
+     "webm": 58475
+    },
+    "iso-left": {
+     "webp": 126510,
+     "gif": 861426,
+     "webm": 54971
+    },
+    "iso-right": {
+     "webp": 134054,
+     "gif": 881541,
+     "webm": 59339
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "title": "Pencil",
+   "tags": "edit write draw pen",
+   "look": "a yellow pencil with a pink eraser",
+   "move": "It scribbles.",
+   "files": {
+    "glb": 1034260,
+    "blend": 1427248,
+    "fbx": 1215756,
+    "usdz": 1798162,
+    "stl": 2846484
+   },
+   "anim": {
+    "front": {
+     "webp": 405286,
+     "gif": 571700,
+     "webm": 256262
+    },
+    "left": {
+     "webp": 421626,
+     "gif": 608793,
+     "webm": 262685
+    },
+    "right": {
+     "webp": 348108,
+     "gif": 519796,
+     "webm": 223217
+    },
+    "iso-left": {
+     "webp": 409444,
+     "gif": 642246,
+     "webm": 259272
+    },
+    "iso-right": {
+     "webp": 325592,
+     "gif": 487523,
+     "webm": 207979
+    }
+   }
+  },
+  {
+   "id": "trash",
+   "title": "Trash",
+   "tags": "delete remove bin garbage",
+   "look": "a gray trash can with a teal lid",
+   "move": "The lid opens and closes, and it shakes.",
+   "files": {
+    "glb": 1499564,
+    "blend": 2025687,
+    "fbx": 1671772,
+    "usdz": 2595046,
+    "stl": 4140484
+   },
+   "anim": {
+    "front": {
+     "webp": 261188,
+     "gif": 735388,
+     "webm": 193892
+    },
+    "left": {
+     "webp": 274806,
+     "gif": 675574,
+     "webm": 197465
+    },
+    "right": {
+     "webp": 280842,
+     "gif": 673254,
+     "webm": 200424
+    },
+    "iso-left": {
+     "webp": 291684,
+     "gif": 749143,
+     "webm": 196445
+    },
+    "iso-right": {
+     "webp": 294408,
+     "gif": 763279,
+     "webm": 195912
+    }
+   }
+  },
+  {
+   "id": "bolt",
+   "title": "Bolt",
+   "tags": "lightning fast energy power flash",
+   "look": "a yellow lightning bolt with an orange edge",
+   "move": "It zaps.",
+   "files": {
+    "glb": 765488,
+    "blend": 1033385,
+    "fbx": 833148,
+    "usdz": 1313502,
+    "stl": 2110884
+   },
+   "anim": {
+    "front": {
+     "webp": 351686,
+     "gif": 514103,
+     "webm": 191358
+    },
+    "left": {
+     "webp": 353280,
+     "gif": 530338,
+     "webm": 191239
+    },
+    "right": {
+     "webp": 332546,
+     "gif": 506284,
+     "webm": 182605
+    },
+    "iso-left": {
+     "webp": 353152,
+     "gif": 565279,
+     "webm": 193399
+    },
+    "iso-right": {
+     "webp": 318998,
+     "gif": 484266,
+     "webm": 172511
+    }
+   }
+  },
+  {
+   "id": "chart",
+   "title": "Chart",
+   "tags": "bars graph stats analytics data",
+   "look": "a chart with three bars, in pink, yellow and green",
+   "move": "The bars drop and grow back.",
+   "files": {
+    "glb": 588356,
+    "blend": 742200,
+    "fbx": 669212,
+    "usdz": 989816,
+    "stl": 1607884
+   },
+   "anim": {
+    "front": {
+     "webp": 268344,
+     "gif": 668080,
+     "webm": 168943
+    },
+    "left": {
+     "webp": 280310,
+     "gif": 763121,
+     "webm": 145207
+    },
+    "right": {
+     "webp": 283492,
+     "gif": 671510,
+     "webm": 140519
+    },
+    "iso-left": {
+     "webp": 310888,
+     "gif": 852428,
+     "webm": 142735
+    },
+    "iso-right": {
+     "webp": 284492,
+     "gif": 647297,
+     "webm": 130698
+    }
+   }
+  },
+  {
+   "id": "bulb",
+   "title": "Idea",
+   "tags": "idea light lamp tip",
+   "look": "a yellow light bulb with orange rays",
+   "move": "The rays pop.",
+   "files": {
+    "glb": 509812,
+    "blend": 733782,
+    "fbx": 643644,
+    "usdz": 866381,
+    "stl": 1351684
+   },
+   "anim": {
+    "front": {
+     "webp": 290188,
+     "gif": 364034,
+     "webm": 190086
+    },
+    "left": {
+     "webp": 287068,
+     "gif": 372264,
+     "webm": 188869
+    },
+    "right": {
+     "webp": 293350,
+     "gif": 366618,
+     "webm": 188426
+    },
+    "iso-left": {
+     "webp": 303288,
+     "gif": 416371,
+     "webm": 199385
+    },
+    "iso-right": {
+     "webp": 319668,
+     "gif": 416817,
+     "webm": 199460
+    }
+   }
+  }
+ ],
+ "packs": [
+  {
+   "id": "everything",
+   "title": "Everything",
+   "file": "zips/puffy-icons-everything.zip",
+   "bytes": 489001557,
+   "files": 1440
+  },
+  {
+   "id": "front",
+   "title": "Front",
+   "file": "zips/puffy-icons-front.zip",
+   "bytes": 15379063,
+   "files": 160
+  },
+  {
+   "id": "3-4-left",
+   "title": "3/4 L",
+   "file": "zips/puffy-icons-3-4-left.zip",
+   "bytes": 15551259,
+   "files": 160
+  },
+  {
+   "id": "3-4-right",
+   "title": "3/4 R",
+   "file": "zips/puffy-icons-3-4-right.zip",
+   "bytes": 15271091,
+   "files": 160
+  },
+  {
+   "id": "isometric-left",
+   "title": "Isometric L",
+   "file": "zips/puffy-icons-isometric-left.zip",
+   "bytes": 15033092,
+   "files": 160
+  },
+  {
+   "id": "isometric-right",
+   "title": "Isometric R",
+   "file": "zips/puffy-icons-isometric-right.zip",
+   "bytes": 14248336,
+   "files": 160
+  },
+  {
+   "id": "all-png",
+   "title": "All PNGs",
+   "file": "zips/puffy-icons-all-png.zip",
+   "bytes": 75468061,
+   "files": 800
+  },
+  {
+   "id": "animated",
+   "title": "Animated",
+   "file": "zips/puffy-icons-animated.zip",
+   "bytes": 235656591,
+   "files": 480
+  },
+  {
+   "id": "3d",
+   "title": "3D files",
+   "file": "zips/puffy-icons-3d.zip",
+   "bytes": 177884295,
+   "files": 160
+  }
+ ]
+}

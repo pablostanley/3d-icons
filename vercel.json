@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/zips/:file",
+      "destination": "https://github.com/pablostanley/3d-icons/releases/latest/download/:file",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(png|anim|3d|thumbs|preview|lib)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800" }]
+    },
+    {
+      "source": "/(png|anim|3d)/(.*)",
+      "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }]
+    }
+  ]
+}

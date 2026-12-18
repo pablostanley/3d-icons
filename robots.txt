@@ -1,0 +1,7 @@
+# Everyone is welcome, AI tools too: there is a guide for you in llms.txt
+# The zips are big and have the same files you can get one by one
+User-agent: *
+Allow: /
+Disallow: /zips/
+
+Sitemap: https://3d-icons.pablostanley.com/sitemap.xml
