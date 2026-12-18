@@ -1,0 +1,105 @@
+# Puffy 3D icons
+
+> Free puffy 3D icons for your site, as PNGs, animations and 3D files. Each one comes from five angles, and you can spin it to pick your own. No credit needed. Made by Pablo Stanley. License: CC0 1.0 (public domain).
+
+Links here start from the folder this file is in.
+
+There are 32 icons now, and more are coming. They are real 3D models, soft and matte, rendered with a clear background. You can use them for anything, paid work too, with no credit and no need to ask.
+
+## How to use them
+
+Copy the files into your own project instead of loading them from this site. Every file follows the same pattern, so you can build any address from an icon id:
+
+- PNG: `png/{angle}/{size}/{id}.png`
+- Animation: `anim/{angle}/{id}.{webp|gif|webm}`
+- 3D file: `3d/{format}/{id}.{format}`, where format is `glb`, `blend`, `fbx`, `usdz` or `stl`
+- Page for people: `icon/{id}/`
+
+What goes in each part:
+
+- `angle`: `front` (Front), `left` (3/4 L), `right` (3/4 R), `iso-left` (Isometric L), `iso-right` (Isometric R). Left and right mean the way the icon faces. If you are not sure, use `right`, and keep the same angle for all the icons on a page.
+- `size`: `64`, `128`, `256`, `512`, `1024` pixels, always square. Pick about double the size you show it at, so it looks sharp.
+- `webp`: the best one for animations on a site. 512 px, clear background.
+- `gif`: works everywhere, like email, but has hard edges and shows a thin pale outline on dark pages. 256 px.
+- `webm`: video, 512 px. The background turns black in Safari, so use `webp` there.
+- `glb`: for live 3D on the web (three.js, model-viewer). It has the animation inside.
+- `blend`: the source, made with Blender 5.3. `fbx`: other 3D apps. `usdz`: iPhone and iPad. `stl`: 3D printing.
+
+Still icon:
+
+```html
+<img src="/icons/heart.png" width="96" height="96" alt="">
+```
+
+Use an empty `alt` when there is text next to it, and a real one when the icon is alone.
+
+Animated only for people who are ok with motion:
+
+```html
+<picture>
+  <source srcset="/icons/heart.webp" media="(prefers-reduced-motion: no-preference)">
+  <img src="/icons/heart.png" width="96" height="96" alt="">
+</picture>
+```
+
+The animations are framed a bit wider than the PNGs, so the whole move fits. The icon looks smaller in them at the same size.
+
+Get one from the command line:
+
+```sh
+curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
+```
+
+## Icons
+
+- [Home](icon/home/): id `home`. A yellow house with a red roof, a chimney, a door and a round window. It crouches and hops. Good for: house, main, start, building.
+- [Search](icon/search/): id `search`. A blue magnifying glass with an orange handle. It circles around, looking. Good for: find, magnifier, look, zoom.
+- [User](icon/user/): id `user`. A person with a yellow head and a purple body. It hops and tilts its head. Good for: person, account, profile, people, avatar.
+- [Settings](icon/settings/): id `settings`. A teal gear with a yellow center. It makes one full turn. Good for: gear, cog, preferences, options.
+- [Bell](icon/bell/): id `bell`. A yellow bell with a red clapper. It swings from side to side. Good for: notification, alert, ring, alarm.
+- [Mail](icon/mail/): id `mail`. A blue envelope with a red seal and a letter inside. It opens and the letter slides out. Good for: email, envelope, letter, message, contact.
+- [Chat](icon/chat/): id `chat`. A green speech bubble with three dots, and a blue one behind. The dots bounce one after another. Good for: message, bubble, comment, talk, support.
+- [Heart](icon/heart/): id `heart`. A puffy red heart on a pink edge, with a white shine. It beats twice. Good for: love, like, favorite.
+- [Star](icon/star/): id `star`. A puffy yellow star with an orange edge. It jumps and spins. Good for: favorite, rating, review.
+- [Bookmark](icon/bookmark/): id `bookmark`. A pink ribbon with stitches and a yellow star. It sways like cloth. Good for: save, ribbon, later.
+- [Calendar](icon/calendar/): id `calendar`. A red calendar with two rings and one day in blue. The days ripple and the blue one pops. Good for: date, event, schedule, day.
+- [Clock](icon/clock/): id `clock`. A teal alarm clock with two yellow bells. The hand goes around to 12 and it rings. Good for: time, alarm, hour, watch.
+- [Camera](icon/camera/): id `camera`. A blue and cream camera with a big lens. The lens grows out and the flash goes off. Good for: photo, picture, shoot.
+- [Image](icon/image/): id `image`. A framed picture of green hills and a sun. The sun sets behind the hills and comes back. Good for: picture, photo, gallery, landscape.
+- [Play](icon/play/): id `play`. A round purple button with a white triangle. It presses in, like a real button. Good for: video, start, button, media.
+- [Download](icon/download/): id `download`. A green arrow going into a blue tray. The arrow lifts and drops into the tray. Good for: arrow, save, get, tray.
+- [Lock](icon/lock/): id `lock`. A yellow padlock with a keyhole. It unlocks, swings open and closes again. Good for: secure, password, private, padlock.
+- [Rocket](icon/rocket/): id `rocket`. A cream rocket with a red nose, red fins and a round window. It flies up and its flame grows. Good for: launch, startup, ship, space.
+- [Shield](icon/shield/): id `shield`. A blue shield with a white check. The check draws itself. Good for: security, safe, protect, check.
+- [Shopping bag](icon/bag/): id `bag`. A pink shopping bag with a white heart and a small yellow tag. It hops. Good for: shopping, shop, buy, store, cart.
+- [Card](icon/card/): id `card`. A teal credit card with a chip. It spins once. Good for: credit, payment, pay, bank, money.
+- [Gift](icon/gift/): id `gift`. A red box with a yellow ribbon and bow. It shakes and the lid opens. Good for: present, box, surprise, birthday.
+- [Location](icon/pin/): id `pin`. A red map pin on a small green map. It hops off the map. Good for: location, map, place, marker.
+- [Globe](icon/globe/): id `globe`. A small world on an orange stand. It turns once. Good for: world, earth, web, international.
+- [Cloud](icon/cloud/): id `cloud`. A blue cloud with a small white one in front. The two clouds drift. Good for: weather, sky, storage, upload.
+- [Folder](icon/folder/): id `folder`. A yellow folder with paper inside. It opens and the paper rises. Good for: files, directory, open.
+- [Document](icon/document/): id `document`. A white page with a folded corner and lines of text. The lines draw one by one. Good for: file, page, paper, text.
+- [Pencil](icon/pencil/): id `pencil`. A yellow pencil with a pink eraser. It scribbles. Good for: edit, write, draw, pen.
+- [Trash](icon/trash/): id `trash`. A gray trash can with a teal lid. The lid opens and closes, and it shakes. Good for: delete, remove, bin, garbage.
+- [Bolt](icon/bolt/): id `bolt`. A yellow lightning bolt with an orange edge. It zaps. Good for: lightning, fast, energy, power, flash.
+- [Chart](icon/chart/): id `chart`. A chart with three bars, in pink, yellow and green. The bars drop and grow back. Good for: bars, graph, stats, analytics, data.
+- [Idea](icon/bulb/): id `bulb`. A yellow light bulb with orange rays. The rays pop. Good for: idea, light, lamp, tip.
+
+## Packs
+
+- [Everything](zips/puffy-icons-everything.zip): 1,440 files, 489 MB
+- [Front](zips/puffy-icons-front.zip): 160 files, 15 MB
+- [3/4 L](zips/puffy-icons-3-4-left.zip): 160 files, 16 MB
+- [3/4 R](zips/puffy-icons-3-4-right.zip): 160 files, 15 MB
+- [Isometric L](zips/puffy-icons-isometric-left.zip): 160 files, 15 MB
+- [Isometric R](zips/puffy-icons-isometric-right.zip): 160 files, 14 MB
+- [All PNGs](zips/puffy-icons-all-png.zip): 800 files, 75 MB
+- [Animated](zips/puffy-icons-animated.zip): 480 files, 236 MB
+- [3D files](zips/puffy-icons-3d.zip): 160 files, 178 MB
+
+## More
+
+- [The list as JSON](data.json): every icon with its id, words, formats and file sizes
+- [License](LICENSE.txt): CC0 1.0, the full text
+- [Pablo Stanley on Substack](https://pablostanley.substack.com/)
+- [Pablo Stanley on Twitter](https://x.com/pablostanley)
