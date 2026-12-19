@@ -1552,40 +1552,40 @@
    "id": "eiffel-tower",
    "title": "Eiffel Tower",
    "tags": "paris france travel landmark tower monument",
-   "look": "a chunky amber Eiffel Tower with a big arch and three tiers",
+   "look": "an inflated sky-blue Eiffel Tower with rounded arches and cobalt platforms",
    "move": "It crouches, hops and sways a little.",
    "files": {
-    "glb": 82300,
-    "blend": 141974,
-    "fbx": 193068,
-    "usdz": 39012,
-    "stl": 747284
+    "glb": 1185916,
+    "blend": 1130016,
+    "fbx": 1271564,
+    "usdz": 504813,
+    "stl": 13022484
    },
    "anim": {
     "front": {
-     "webp": 550754,
-     "gif": 654451,
-     "webm": 128084
+     "webp": 580730,
+     "gif": 806358,
+     "webm": 133170
     },
     "left": {
-     "webp": 629080,
-     "gif": 772780,
-     "webm": 123674
+     "webp": 580290,
+     "gif": 866837,
+     "webm": 123351
     },
     "right": {
-     "webp": 622618,
-     "gif": 788412,
-     "webm": 120230
+     "webp": 576634,
+     "gif": 880672,
+     "webm": 119741
     },
     "iso-left": {
-     "webp": 604488,
-     "gif": 872368,
-     "webm": 110085
+     "webp": 615624,
+     "gif": 986565,
+     "webm": 114313
     },
     "iso-right": {
-     "webp": 608206,
-     "gif": 881754,
-     "webm": 107461
+     "webp": 621482,
+     "gif": 1009424,
+     "webm": 112605
     }
    }
   },
@@ -1634,40 +1634,40 @@
    "id": "event",
    "title": "Event",
    "tags": "party celebrate celebration confetti popper fun launch",
-   "look": "a striped party popper with colorful confetti and curly streamers",
-   "move": "It squashes and pops, sending the confetti out for a tumble.",
+   "look": "a tilted striped party popper bursting with chunky confetti and curly streamers",
+   "move": "It squashes, pops, and sends the confetti tumbling into a colorful fan.",
    "files": {
-    "glb": 387964,
-    "blend": 300832,
-    "fbx": 620172,
-    "usdz": 133848,
-    "stl": 3774484
+    "glb": 395948,
+    "blend": 324243,
+    "fbx": 583644,
+    "usdz": 147905,
+    "stl": 3688084
    },
    "anim": {
     "front": {
-     "webp": 631726,
-     "gif": 792845,
-     "webm": 203149
+     "webp": 523366,
+     "gif": 677738,
+     "webm": 159722
     },
     "left": {
-     "webp": 613660,
-     "gif": 964688,
-     "webm": 169453
+     "webp": 538882,
+     "gif": 595420,
+     "webm": 183897
     },
     "right": {
-     "webp": 622348,
-     "gif": 831876,
-     "webm": 194167
+     "webp": 394206,
+     "gif": 527597,
+     "webm": 114039
     },
     "iso-left": {
-     "webp": 619910,
-     "gif": 1127688,
-     "webm": 158449
+     "webp": 585132,
+     "gif": 638949,
+     "webm": 194539
     },
     "iso-right": {
-     "webp": 623324,
-     "gif": 953720,
-     "webm": 182635
+     "webp": 343096,
+     "gif": 447495,
+     "webm": 111853
     }
    }
   }
@@ -1677,63 +1677,63 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 671210093,
+   "bytes": 684568480,
    "files": 1800
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 20750177,
+   "bytes": 20838774,
    "files": 200
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 21100450,
+   "bytes": 21050641,
    "files": 200
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 20759019,
+   "bytes": 20590367,
    "files": 200
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 20416785,
+   "bytes": 20427495,
    "files": 200
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 19633440,
+   "bytes": 19377658,
    "files": 200
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 102659871,
+   "bytes": 102284935,
    "files": 1000
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 298942045,
+   "bytes": 296841689,
    "files": 600
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 269608177,
+   "bytes": 285441856,
    "files": 200
   }
  ]

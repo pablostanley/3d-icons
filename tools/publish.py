@@ -28,6 +28,17 @@ def stills(id):
             if 20_000<=len(blob)<=25_000:break
             if len(blob)<20_000:low=q+1
             else:high=q-1
+        if len(best[1])>25_000:
+            # Disconnected confetti adds alpha edges. Preserve the usual search,
+            # then find the highest lower quality that satisfies the byte cap.
+            low,high=1,69
+            while low<=high:
+                q=(low+high)//2;buffer=io.BytesIO()
+                thumb.save(buffer,format='WEBP',quality=q,method=6,lossless=False)
+                blob=buffer.getvalue()
+                if len(blob)<=25_000:
+                    best=(abs(len(blob)-22500),blob);low=q+1
+                else:high=q-1
         out.write_bytes(best[1])
 
 def gif_frame(im):

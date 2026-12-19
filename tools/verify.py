@@ -40,7 +40,7 @@ def main():
     for id in a.ids:
         item=icons[id];meta=json.loads((a.scratch/id/'build.json').read_text());expected=math.ceil((meta['frame_end']+1)*25/30)*40
         # Tower is intentionally tall; its broad body is reviewed in the style strip.
-        assert fill_ratio(id)>=(.24 if id=='eiffel-tower' else .439),(id,'insufficient front fill',fill_ratio(id))
+        assert fill_ratio(id)>=(.35 if id=='eiffel-tower' else .439),(id,'insufficient front fill',fill_ratio(id))
         for view in views:
             for size in data['sizes']:
                 im=Image.open(ROOT/f'png/{view}/{size}/{id}.png');assert im.mode=='RGBA' and im.size==(size,size)
