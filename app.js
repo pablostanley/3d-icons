@@ -146,7 +146,7 @@ const angleOptions = (pic, px) => D.views.map(v => ({ value: v.id, text: v.title
 
 // ---------- first screen ----------
 // what goes where on the big wall, so the colors are well spread. Anything not in here just goes at the end
-const ORDER = 'document cloud download calendar bookmark user trash star settings camera heart rocket bolt bag gift clock chat image shield home mail bulb play bell search folder pencil card lock globe chart pin'.split(' ');
+const ORDER = 'document cloud download calendar bookmark user trash star settings camera heart rocket bolt bag gift clock chat image shield home mail bulb play bell search folder pencil card lock globe chart pin success coffee'.split(' ');
 function poster() {
   const grid = $('#poster'), pitch = $('.pitch', grid), rank = i => (ORDER.indexOf(i.id) + 1 || 99), icons = [...D.icons].sort((a, b) => rank(a) - rank(b)); let toys = [], count = 0, seen = true;
   const centre = () => { const r = pitch.getBoundingClientRect(); return [r.left + Math.min(r.width, innerWidth) / 2, r.top + r.height / 2] };

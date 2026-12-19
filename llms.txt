@@ -4,7 +4,7 @@
 
 Links here start from the folder this file is in.
 
-There are 32 icons now, and more are coming. They are real 3D models, soft and matte, rendered with a clear background. You can use them for anything, paid work too, with no credit and no need to ask.
+There are 34 icons now, and more are coming. They are real 3D models, soft and matte, rendered with a clear background. You can use them for anything, paid work too, with no credit and no need to ask.
 
 ## How to use them
 
@@ -84,18 +84,20 @@ curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
 - [Bolt](icon/bolt/): id `bolt`. A yellow lightning bolt with an orange edge. It zaps. Good for: lightning, fast, energy, power, flash.
 - [Chart](icon/chart/): id `chart`. A chart with three bars, in pink, yellow and green. The bars drop and grow back. Good for: bars, graph, stats, analytics, data.
 - [Idea](icon/bulb/): id `bulb`. A yellow light bulb with orange rays. The rays pop. Good for: idea, light, lamp, tip.
+- [Success](icon/success/): id `success`. A round green badge with a big white check. It pops up and the check gives a little bounce. Good for: check, done, complete, approved, yes, badge.
+- [Coffee](icon/coffee/): id `coffee`. A cream coffee cup on a saucer, with three curls of steam. It gives a warm wiggle as the steam rises and sways. Good for: cafe, cup, drink, espresso, morning, hot, steam.
 
 ## Packs
 
-- [Everything](zips/puffy-icons-everything.zip): 1,440 files, 489 MB
-- [Front](zips/puffy-icons-front.zip): 160 files, 15 MB
-- [3/4 L](zips/puffy-icons-3-4-left.zip): 160 files, 16 MB
-- [3/4 R](zips/puffy-icons-3-4-right.zip): 160 files, 15 MB
-- [Isometric L](zips/puffy-icons-isometric-left.zip): 160 files, 15 MB
-- [Isometric R](zips/puffy-icons-isometric-right.zip): 160 files, 14 MB
-- [All PNGs](zips/puffy-icons-all-png.zip): 800 files, 75 MB
-- [Animated](zips/puffy-icons-animated.zip): 480 files, 236 MB
-- [3D files](zips/puffy-icons-3d.zip): 160 files, 178 MB
+- [Everything](zips/puffy-icons-everything.zip): 1,530 files, 579 MB
+- [Front](zips/puffy-icons-front.zip): 170 files, 17 MB
+- [3/4 L](zips/puffy-icons-3-4-left.zip): 170 files, 17 MB
+- [3/4 R](zips/puffy-icons-3-4-right.zip): 170 files, 16 MB
+- [Isometric L](zips/puffy-icons-isometric-left.zip): 170 files, 16 MB
+- [Isometric R](zips/puffy-icons-isometric-right.zip): 170 files, 15 MB
+- [All PNGs](zips/puffy-icons-all-png.zip): 850 files, 81 MB
+- [Animated](zips/puffy-icons-animated.zip): 510 files, 251 MB
+- [3D files](zips/puffy-icons-3d.zip): 170 files, 246 MB
 
 ## More
 

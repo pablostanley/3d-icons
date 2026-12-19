@@ -1342,6 +1342,88 @@
      "webm": 199460
     }
    }
+  },
+  {
+   "id": "success",
+   "title": "Success",
+   "tags": "check done complete approved yes badge",
+   "look": "a round green badge with a big white check",
+   "move": "It pops up and the check gives a little bounce.",
+   "files": {
+    "glb": 81864,
+    "blend": 159988,
+    "fbx": 114092,
+    "usdz": 33716,
+    "stl": 837684
+   },
+   "anim": {
+    "front": {
+     "webp": 329544,
+     "gif": 1013812,
+     "webm": 64200
+    },
+    "left": {
+     "webp": 309988,
+     "gif": 925745,
+     "webm": 60787
+    },
+    "right": {
+     "webp": 319014,
+     "gif": 893239,
+     "webm": 59861
+    },
+    "iso-left": {
+     "webp": 289382,
+     "gif": 836121,
+     "webm": 57164
+    },
+    "iso-right": {
+     "webp": 311608,
+     "gif": 834330,
+     "webm": 56762
+    }
+   }
+  },
+  {
+   "id": "coffee",
+   "title": "Coffee",
+   "tags": "cafe cup drink espresso morning hot steam",
+   "look": "a cream coffee cup on a saucer, with three curls of steam",
+   "move": "It gives a warm wiggle as the steam rises and sways.",
+   "files": {
+    "glb": 223956,
+    "blend": 231540,
+    "fbx": 310460,
+    "usdz": 93036,
+    "stl": 2403284
+   },
+   "anim": {
+    "front": {
+     "webp": 729950,
+     "gif": 903913,
+     "webm": 172956
+    },
+    "left": {
+     "webp": 675802,
+     "gif": 940171,
+     "webm": 150797
+    },
+    "right": {
+     "webp": 666840,
+     "gif": 923261,
+     "webm": 143186
+    },
+    "iso-left": {
+     "webp": 671484,
+     "gif": 1131195,
+     "webm": 126098
+    },
+    "iso-right": {
+     "webp": 660828,
+     "gif": 1113835,
+     "webm": 118526
+    }
+   }
   }
  ],
  "packs": [
@@ -1349,64 +1431,64 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 489001557,
-   "files": 1440
+   "bytes": 578860854,
+   "files": 1530
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 15379063,
-   "files": 160
+   "bytes": 16601878,
+   "files": 170
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 15551259,
-   "files": 160
+   "bytes": 16731682,
+   "files": 170
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 15271091,
-   "files": 160
+   "bytes": 16445459,
+   "files": 170
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 15033092,
-   "files": 160
+   "bytes": 16236313,
+   "files": 170
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 14248336,
-   "files": 160
+   "bytes": 15440121,
+   "files": 170
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 75468061,
-   "files": 800
+   "bytes": 81455453,
+   "files": 850
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 235656591,
-   "files": 480
+   "bytes": 251073513,
+   "files": 510
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 177884295,
-   "files": 160
+   "bytes": 246331888,
+   "files": 170
   }
  ]
 }
