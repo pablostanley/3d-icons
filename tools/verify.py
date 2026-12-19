@@ -96,6 +96,8 @@ def main():
         assert f'/icon/{id}/' in (ROOT/'sitemap.xml').read_text()
         assert f'id `{id}`.' in (ROOT/'llms.txt').read_text()
     assert f'{len(icons)} icons so far' in (ROOT/'README.md').read_text()
+    assert f'There are {len(icons)} icons now' in (ROOT/'llms.txt').read_text()
+    assert index==pack_labels(index,data),'Stale pack labels in index.html'
     # Original reference pages may only differ in their pack-size label.
     for id in icons.keys()-set(a.ids):
         old=subprocess.check_output(['git','show',f'HEAD:icon/{id}/index.html'],cwd=ROOT,text=True)

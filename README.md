@@ -6,7 +6,7 @@ Free puffy 3D icons for your site, as PNGs, animations and 3D files. Each one co
 
 ![Puffy 3D icons](preview.jpg)
 
-34 icons so far, more coming. They are real 3D models, soft and matte, rendered with a clear background.
+40 icons so far, more coming. They are real 3D models, soft and matte, rendered with a clear background.
 
 ## What's in here
 

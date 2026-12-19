@@ -63,6 +63,12 @@ def integrate(data,new_ids=()):
     count=len(data['icons']);ids=[i['id'] for i in data['icons']]
     app_path=ROOT/'app.js';app=app_path.read_text();m=re.search(r"const ORDER = '([^']+)'",app)
     order=[id for id in m[1].split() if id in ids]+[id for id in ids if id not in m[1].split()]
+    # Related icons sit together even when they are published in separate batches.
+    for anchor,group in [('shield',['success','failure','empty']),('chat',['meeting']),('clock',['coffee']),('globe',['eiffel-tower']),('play',['arcade']),('calendar',['event'])]:
+        present=[id for id in group if id in ids]
+        order=[id for id in order if id not in present]
+        at=order.index(anchor)+1
+        order[at:at]=present
     changed=' '.join(order)!=m[1]
     if changed:
         app=app[:m.start(1)]+' '.join(order)+app[m.end(1):];app_path.write_text(app)

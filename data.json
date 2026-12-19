@@ -1347,40 +1347,40 @@
    "id": "success",
    "title": "Success",
    "tags": "check done complete approved yes badge",
-   "look": "a round green badge with a big white check",
+   "look": "a thick puffy green badge with a big white check",
    "move": "It pops up and the check gives a little bounce.",
    "files": {
-    "glb": 81864,
-    "blend": 159988,
-    "fbx": 114092,
-    "usdz": 33716,
-    "stl": 837684
+    "glb": 152148,
+    "blend": 197627,
+    "fbx": 176092,
+    "usdz": 57193,
+    "stl": 1605684
    },
    "anim": {
     "front": {
-     "webp": 329544,
-     "gif": 1013812,
-     "webm": 64200
+     "webp": 392196,
+     "gif": 1108135,
+     "webm": 73678
     },
     "left": {
-     "webp": 309988,
-     "gif": 925745,
-     "webm": 60787
+     "webp": 358744,
+     "gif": 1015153,
+     "webm": 70889
     },
     "right": {
-     "webp": 319014,
-     "gif": 893239,
-     "webm": 59861
+     "webp": 368916,
+     "gif": 991881,
+     "webm": 67263
     },
     "iso-left": {
-     "webp": 289382,
-     "gif": 836121,
-     "webm": 57164
+     "webp": 326762,
+     "gif": 937987,
+     "webm": 66452
     },
     "iso-right": {
-     "webp": 311608,
-     "gif": 834330,
-     "webm": 56762
+     "webp": 352266,
+     "gif": 955202,
+     "webm": 64767
     }
    }
   },
@@ -1388,40 +1388,286 @@
    "id": "coffee",
    "title": "Coffee",
    "tags": "cafe cup drink espresso morning hot steam",
-   "look": "a cream coffee cup on a saucer, with three curls of steam",
+   "look": "a red coffee cup on a cream saucer, with two puffy curls of steam",
    "move": "It gives a warm wiggle as the steam rises and sways.",
    "files": {
-    "glb": 223956,
-    "blend": 231540,
-    "fbx": 310460,
-    "usdz": 93036,
-    "stl": 2403284
+    "glb": 352232,
+    "blend": 356226,
+    "fbx": 428140,
+    "usdz": 144850,
+    "stl": 3775284
    },
    "anim": {
     "front": {
-     "webp": 729950,
-     "gif": 903913,
-     "webm": 172956
+     "webp": 756284,
+     "gif": 1013205,
+     "webm": 146771
     },
     "left": {
-     "webp": 675802,
-     "gif": 940171,
-     "webm": 150797
+     "webp": 723432,
+     "gif": 1042932,
+     "webm": 118782
     },
     "right": {
-     "webp": 666840,
-     "gif": 923261,
-     "webm": 143186
+     "webp": 700704,
+     "gif": 1029716,
+     "webm": 117160
     },
     "iso-left": {
-     "webp": 671484,
-     "gif": 1131195,
-     "webm": 126098
+     "webp": 727600,
+     "gif": 1153612,
+     "webm": 91441
     },
     "iso-right": {
-     "webp": 660828,
-     "gif": 1113835,
-     "webm": 118526
+     "webp": 714782,
+     "gif": 1115556,
+     "webm": 89799
+    }
+   }
+  },
+  {
+   "id": "failure",
+   "title": "Failure",
+   "tags": "error failed cancel close no wrong badge",
+   "look": "a thick puffy red badge with a big white X",
+   "move": "It pops up, shakes no and settles.",
+   "files": {
+    "glb": 311860,
+    "blend": 351147,
+    "fbx": 315388,
+    "usdz": 123920,
+    "stl": 3391284
+   },
+   "anim": {
+    "front": {
+     "webp": 707422,
+     "gif": 1290739,
+     "webm": 123027
+    },
+    "left": {
+     "webp": 649938,
+     "gif": 1167715,
+     "webm": 112979
+    },
+    "right": {
+     "webp": 659062,
+     "gif": 1198164,
+     "webm": 110397
+    },
+    "iso-left": {
+     "webp": 606166,
+     "gif": 1140573,
+     "webm": 109302
+    },
+    "iso-right": {
+     "webp": 613986,
+     "gif": 1142768,
+     "webm": 108005
+    }
+   }
+  },
+  {
+   "id": "empty",
+   "title": "Empty",
+   "tags": "box nothing no results empty state package cardboard",
+   "look": "an empty cardboard box with all four flaps open",
+   "move": "The flaps open, and the box hops and tips to show there is nothing inside.",
+   "files": {
+    "glb": 79592,
+    "blend": 135517,
+    "fbx": 257020,
+    "usdz": 43934,
+    "stl": 600084
+   },
+   "anim": {
+    "front": {
+     "webp": 435522,
+     "gif": 998333,
+     "webm": 116118
+    },
+    "left": {
+     "webp": 563722,
+     "gif": 1079564,
+     "webm": 129201
+    },
+    "right": {
+     "webp": 561504,
+     "gif": 1088886,
+     "webm": 121513
+    },
+    "iso-left": {
+     "webp": 541368,
+     "gif": 986314,
+     "webm": 120754
+    },
+    "iso-right": {
+     "webp": 537920,
+     "gif": 973021,
+     "webm": 113073
+    }
+   }
+  },
+  {
+   "id": "meeting",
+   "title": "Meeting",
+   "tags": "team people talk collaboration group table discussion",
+   "look": "three colorful people around a round cream table",
+   "move": "They bob one at a time, taking turns talking.",
+   "files": {
+    "glb": 327708,
+    "blend": 188560,
+    "fbx": 448764,
+    "usdz": 68197,
+    "stl": 3187284
+   },
+   "anim": {
+    "front": {
+     "webp": 266110,
+     "gif": 703324,
+     "webm": 55470
+    },
+    "left": {
+     "webp": 244498,
+     "gif": 752818,
+     "webm": 51315
+    },
+    "right": {
+     "webp": 241638,
+     "gif": 756448,
+     "webm": 49972
+    },
+    "iso-left": {
+     "webp": 223100,
+     "gif": 768906,
+     "webm": 43925
+    },
+    "iso-right": {
+     "webp": 219998,
+     "gif": 789059,
+     "webm": 42516
+    }
+   }
+  },
+  {
+   "id": "eiffel-tower",
+   "title": "Eiffel Tower",
+   "tags": "paris france travel landmark tower monument",
+   "look": "a chunky amber Eiffel Tower with a big arch and three tiers",
+   "move": "It crouches, hops and sways a little.",
+   "files": {
+    "glb": 82300,
+    "blend": 141974,
+    "fbx": 193068,
+    "usdz": 39012,
+    "stl": 747284
+   },
+   "anim": {
+    "front": {
+     "webp": 550754,
+     "gif": 654451,
+     "webm": 128084
+    },
+    "left": {
+     "webp": 629080,
+     "gif": 772780,
+     "webm": 123674
+    },
+    "right": {
+     "webp": 622618,
+     "gif": 788412,
+     "webm": 120230
+    },
+    "iso-left": {
+     "webp": 604488,
+     "gif": 872368,
+     "webm": 110085
+    },
+    "iso-right": {
+     "webp": 608206,
+     "gif": 881754,
+     "webm": 107461
+    }
+   }
+  },
+  {
+   "id": "arcade",
+   "title": "Arcade",
+   "tags": "game gaming play retro cabinet joystick pixels",
+   "look": "a purple arcade cabinet with a dark screen and a red joystick",
+   "move": "The joystick wiggles, the buttons press and a pixel blinks.",
+   "files": {
+    "glb": 313900,
+    "blend": 218663,
+    "fbx": 625404,
+    "usdz": 134385,
+    "stl": 2976884
+   },
+   "anim": {
+    "front": {
+     "webp": 337208,
+     "gif": 1028860,
+     "webm": 50623
+    },
+    "left": {
+     "webp": 402048,
+     "gif": 1053426,
+     "webm": 62237
+    },
+    "right": {
+     "webp": 386314,
+     "gif": 1014397,
+     "webm": 56407
+    },
+    "iso-left": {
+     "webp": 349818,
+     "gif": 972951,
+     "webm": 50925
+    },
+    "iso-right": {
+     "webp": 349412,
+     "gif": 925477,
+     "webm": 46525
+    }
+   }
+  },
+  {
+   "id": "event",
+   "title": "Event",
+   "tags": "party celebrate celebration confetti popper fun launch",
+   "look": "a striped party popper with colorful confetti and curly streamers",
+   "move": "It squashes and pops, sending the confetti out for a tumble.",
+   "files": {
+    "glb": 387964,
+    "blend": 300832,
+    "fbx": 620172,
+    "usdz": 133848,
+    "stl": 3774484
+   },
+   "anim": {
+    "front": {
+     "webp": 631726,
+     "gif": 792845,
+     "webm": 203149
+    },
+    "left": {
+     "webp": 613660,
+     "gif": 964688,
+     "webm": 169453
+    },
+    "right": {
+     "webp": 622348,
+     "gif": 831876,
+     "webm": 194167
+    },
+    "iso-left": {
+     "webp": 619910,
+     "gif": 1127688,
+     "webm": 158449
+    },
+    "iso-right": {
+     "webp": 623324,
+     "gif": 953720,
+     "webm": 182635
     }
    }
   }
@@ -1431,64 +1677,64 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 578860854,
-   "files": 1530
+   "bytes": 671210093,
+   "files": 1800
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 16601878,
-   "files": 170
+   "bytes": 20750177,
+   "files": 200
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 16731682,
-   "files": 170
+   "bytes": 21100450,
+   "files": 200
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 16445459,
-   "files": 170
+   "bytes": 20759019,
+   "files": 200
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 16236313,
-   "files": 170
+   "bytes": 20416785,
+   "files": 200
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 15440121,
-   "files": 170
+   "bytes": 19633440,
+   "files": 200
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 81455453,
-   "files": 850
+   "bytes": 102659871,
+   "files": 1000
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 251073513,
-   "files": 510
+   "bytes": 298942045,
+   "files": 600
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 246331888,
-   "files": 170
+   "bytes": 269608177,
+   "files": 200
   }
  ]
 }

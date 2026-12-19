@@ -4,7 +4,7 @@
 
 Links here start from the folder this file is in.
 
-There are 34 icons now, and more are coming. They are real 3D models, soft and matte, rendered with a clear background. You can use them for anything, paid work too, with no credit and no need to ask.
+There are 40 icons now, and more are coming. They are real 3D models, soft and matte, rendered with a clear background. You can use them for anything, paid work too, with no credit and no need to ask.
 
 ## How to use them
 
@@ -84,20 +84,26 @@ curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
 - [Bolt](icon/bolt/): id `bolt`. A yellow lightning bolt with an orange edge. It zaps. Good for: lightning, fast, energy, power, flash.
 - [Chart](icon/chart/): id `chart`. A chart with three bars, in pink, yellow and green. The bars drop and grow back. Good for: bars, graph, stats, analytics, data.
 - [Idea](icon/bulb/): id `bulb`. A yellow light bulb with orange rays. The rays pop. Good for: idea, light, lamp, tip.
-- [Success](icon/success/): id `success`. A round green badge with a big white check. It pops up and the check gives a little bounce. Good for: check, done, complete, approved, yes, badge.
-- [Coffee](icon/coffee/): id `coffee`. A cream coffee cup on a saucer, with three curls of steam. It gives a warm wiggle as the steam rises and sways. Good for: cafe, cup, drink, espresso, morning, hot, steam.
+- [Success](icon/success/): id `success`. A thick puffy green badge with a big white check. It pops up and the check gives a little bounce. Good for: check, done, complete, approved, yes, badge.
+- [Coffee](icon/coffee/): id `coffee`. A red coffee cup on a cream saucer, with two puffy curls of steam. It gives a warm wiggle as the steam rises and sways. Good for: cafe, cup, drink, espresso, morning, hot, steam.
+- [Failure](icon/failure/): id `failure`. A thick puffy red badge with a big white X. It pops up, shakes no and settles. Good for: error, failed, cancel, close, no, wrong, badge.
+- [Empty](icon/empty/): id `empty`. An empty cardboard box with all four flaps open. The flaps open, and the box hops and tips to show there is nothing inside. Good for: box, nothing, no, results, empty, state, package, cardboard.
+- [Meeting](icon/meeting/): id `meeting`. Three colorful people around a round cream table. They bob one at a time, taking turns talking. Good for: team, people, talk, collaboration, group, table, discussion.
+- [Eiffel Tower](icon/eiffel-tower/): id `eiffel-tower`. A chunky amber Eiffel Tower with a big arch and three tiers. It crouches, hops and sways a little. Good for: paris, france, travel, landmark, tower, monument.
+- [Arcade](icon/arcade/): id `arcade`. A purple arcade cabinet with a dark screen and a red joystick. The joystick wiggles, the buttons press and a pixel blinks. Good for: game, gaming, play, retro, cabinet, joystick, pixels.
+- [Event](icon/event/): id `event`. A striped party popper with colorful confetti and curly streamers. It squashes and pops, sending the confetti out for a tumble. Good for: party, celebrate, celebration, confetti, popper, fun, launch.
 
 ## Packs
 
-- [Everything](zips/puffy-icons-everything.zip): 1,530 files, 579 MB
-- [Front](zips/puffy-icons-front.zip): 170 files, 17 MB
-- [3/4 L](zips/puffy-icons-3-4-left.zip): 170 files, 17 MB
-- [3/4 R](zips/puffy-icons-3-4-right.zip): 170 files, 16 MB
-- [Isometric L](zips/puffy-icons-isometric-left.zip): 170 files, 16 MB
-- [Isometric R](zips/puffy-icons-isometric-right.zip): 170 files, 15 MB
-- [All PNGs](zips/puffy-icons-all-png.zip): 850 files, 81 MB
-- [Animated](zips/puffy-icons-animated.zip): 510 files, 251 MB
-- [3D files](zips/puffy-icons-3d.zip): 170 files, 246 MB
+- [Everything](zips/puffy-icons-everything.zip): 1,800 files, 671 MB
+- [Front](zips/puffy-icons-front.zip): 200 files, 21 MB
+- [3/4 L](zips/puffy-icons-3-4-left.zip): 200 files, 21 MB
+- [3/4 R](zips/puffy-icons-3-4-right.zip): 200 files, 21 MB
+- [Isometric L](zips/puffy-icons-isometric-left.zip): 200 files, 20 MB
+- [Isometric R](zips/puffy-icons-isometric-right.zip): 200 files, 20 MB
+- [All PNGs](zips/puffy-icons-all-png.zip): 1,000 files, 103 MB
+- [Animated](zips/puffy-icons-animated.zip): 600 files, 299 MB
+- [3D files](zips/puffy-icons-3d.zip): 200 files, 270 MB
 
 ## More
 
