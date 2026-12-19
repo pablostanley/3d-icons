@@ -61,10 +61,10 @@ def main():
     sc.cycles.use_denoising=True;sc.cycles.denoiser='OPENIMAGEDENOISE';sc.cycles.max_bounces=8
     sc.cycles.use_animated_seed=False;sc.cycles.seed=0;sc.render.use_persistent_data=True
     sc.view_settings.view_transform='Standard';sc.view_settings.look='None'
-    device(args.device);fit_cameras(root,mod.LAST);sc.frame_set(0)
+    device(args.device);fit_cameras(root,mod.LAST,exclude=getattr(mod,'FIT_EXCLUDE',()));sc.frame_set(0)
     bpy.context.preferences.filepaths.save_version=0
     bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'3d/blend'/f'{args.id}.blend'))
-    manifest={'id':args.id,'meta':mod.META,'last_key':mod.LAST,'frame_end':sc.frame_end,'fps':30,'device':sc.cycles.device}
+    manifest={'id':args.id,'meta':mod.META,'last_key':mod.LAST,'frame_end':sc.frame_end,'fps':30,'device':sc.cycles.device,'fit_exclude':list(getattr(mod,'FIT_EXCLUDE',()))}
     old=json.loads((work/'build.json').read_text()) if (work/'build.json').exists() else {}
     timings=old.get('seconds',{});render_start=time.monotonic()
     if args.stage in ['all','stills','draft']:

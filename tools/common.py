@@ -14,6 +14,7 @@ def material(name):
         sources=['chat','heart','home','calendar','trash']
         sources += [p.stem for p in sorted((ROOT/'3d/blend').glob('*.blend')) if p.stem not in sources]
         for source in sources:
+            if source==bpy.context.scene.name or (ROOT/'3d/blend'/f'{source}.blend').resolve()==Path(bpy.data.filepath).resolve():continue
             with bpy.data.libraries.load(str(ROOT/'3d/blend'/f'{source}.blend'), link=False) as (src,dst):
                 if name in src.materials: dst.materials=[name]
             if name in bpy.data.materials: break
@@ -93,9 +94,13 @@ def tube(name,points,radius,color,parent,sides=16,closed=False):
         direction=(points[-1]-points[-2]).normalized()
         for k in range(1,5):
             a=k*math.pi/10; rings.append((points[-1]+direction*radius*math.sin(a),direction,radius*math.cos(a)))
+    # One least-aligned reference for the whole path avoids frame flips and
+    # pinched seams on closed horizontal rings.
+    axes=[Vector((1,0,0)),Vector((0,1,0)),Vector((0,0,1))]
+    frame_ref=min(axes,key=lambda axis:max(abs(t.dot(axis)) for _,t,_ in rings))
     verts=[]; faces=[]
     for p,t,r in rings:
-        ref=Vector((0,1,0)) if abs(t.y)<.9 else Vector((1,0,0))
+        ref=frame_ref
         u=t.cross(ref).normalized();v=t.cross(u).normalized()
         for j in range(sides):
             a=j*math.tau/sides; verts.append(p+r*(u*math.cos(a)+v*math.sin(a)))
@@ -130,12 +135,12 @@ def interpolate(f,keys):
             return x+(y-x)*t
     return keys[-1][1]
 
-def fit_cameras(root,rest,margin=.08):
+def fit_cameras(root,rest,margin=.08,exclude=()):
     sc=bpy.context.scene;sc.frame_set(rest);bpy.context.view_layer.update()
     # Use evaluated surface vertices, not oversized object-space bounding boxes.
     dg=bpy.context.evaluated_depsgraph_get();pts=[]
     for o in sc.objects:
-        if o.type=='MESH' and o.name.startswith(root.name+'-'):
+        if o.type=='MESH' and o.name.startswith(root.name+'-') and o.name not in exclude:
             ev=o.evaluated_get(dg);me=ev.to_mesh()
             pts.extend(ev.matrix_world@v.co for v in me.vertices);ev.to_mesh_clear()
     for name in VIEWS.values():
@@ -150,4 +155,32 @@ def fit_cameras(root,rest,margin=.08):
         projected=[world_to_camera_view(sc,cam,p) for p in pts]
         cam.data.shift_x=(min(p.x for p in projected)+max(p.x for p in projected))/2-.5
         cam.data.shift_y=(min(p.y for p in projected)+max(p.y for p in projected))/2-.5
+    if exclude:
+        # Fit the main silhouette, then cap the zoom against EVERY motion pose.
+        # Raw subdivision control vertices conservatively enclose the smooth mesh.
+        import numpy as np
+        meshes=[o for o in sc.objects if o.type=='MESH']
+        vertices={o.name:np.array([(*v.co,1) for v in o.data.vertices],dtype=np.float64) for o in meshes}
+        motion=[]
+        for frame in range(rest+1):
+            sc.frame_set(frame);bpy.context.view_layer.update()
+            motion.append(np.concatenate([vertices[o.name]@np.array(o.matrix_world).T for o in meshes]))
+        all_points=np.concatenate(motion);dg=bpy.context.evaluated_depsgraph_get()
+        for name in VIEWS.values():
+            cam=bpy.data.objects[name]
+            for _ in range(3):
+                matrix=cam.calc_matrix_camera(dg,x=1024,y=1024)@cam.matrix_world.inverted()
+                clip=all_points@np.array(matrix).T;uv=clip[:,:2]/clip[:,3:4]*.5+.5
+                lo=uv.min(axis=0);hi=uv.max(axis=0)
+                if min(lo.min(),1-hi.max())>=.025:break
+                ratio=min(1,.95/max(hi-lo))
+                if cam.data.type=='ORTHO':cam.data.ortho_scale/=ratio
+                else:cam.data.lens*=ratio
+                bpy.context.view_layer.update()
+                matrix=cam.calc_matrix_camera(dg,x=1024,y=1024)@cam.matrix_world.inverted()
+                clip=all_points@np.array(matrix).T;uv=clip[:,:2]/clip[:,3:4]*.5+.5
+                center=(uv.min(axis=0)+uv.max(axis=0))/2-.5
+                cam.data.shift_x+=float(center[0]);cam.data.shift_y+=float(center[1])
+                bpy.context.view_layer.update()
+        sc.frame_set(rest)
     sc.camera=bpy.data.objects[VIEWS['front']]

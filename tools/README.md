@@ -69,7 +69,7 @@ All animated transforms have a key at every integer frame with constant
 extrapolation. Frame 0 and the last action frame must be the identical rest pose.
 
 Choose a total frame count divisible by 12 when practical: this lands on both
-30 fps and 25 fps timing grids (these two icons use 84 frames / 2.8 seconds).
+30 fps and 25 fps timing grids (the phase-A/B icons use 84 frames / 2.8 seconds).
 Publishing resamples at 25 fps, rounds duration up to the next 40 ms tick,
 merges consecutive identical frames for WebP/GIF, and retains the final hold.
 Identical Blender poses share an actual render, including the hold frames.
@@ -84,8 +84,8 @@ player (`loop`), since WebM does not have GIF/WebP's infinite-loop field.
 
 ## Site generation and review
 
-`sitegen.py` derives counts and pack sizes from the actual included files, appends
-new ids to `app.js`'s display order, and updates the home wall, structured data,
+`sitegen.py` derives counts and pack sizes from the actual included files, places
+new ids beside related icons in `app.js`'s display order, and updates the home wall, structured data,
 README, llms and sitemap. The legacy page template reproduces all 32 original icon
 pages byte-for-byte (including Heart). Existing icon pages change only in pack-size labels; named
 new pages are generated fully from data. The app cache version changes only in
@@ -105,7 +105,36 @@ python3 tools/verify.py success coffee --scratch /private/tmp/puffy-build
 /opt/homebrew/bin/blender -b --python-exit-code 1 --python tools/verify_exports.py -- success coffee
 ```
 
-The standard contact sheet uses every `png/front/256` image. The style sheet uses
+The standard contact sheet downsamples every canonical `png/front/1024` image to 256 px. The style sheet uses
 512 px fronts in this order: heart, gift, chat, success, coffee, home. Compare
 scale, bevel softness, palette and lighting, and inspect all five views and
 animation poses before publishing. Scratch files and `__pycache__` are not assets.
+
+## Phase B framing gate
+
+After the five stills, compare the new icon at 256 px against two originals:
+
+```sh
+python3 tools/style_strip.py coffee gift home
+python3 tools/verify.py success coffee failure empty meeting eiffel-tower arcade event --fill-only
+```
+
+The strip uses front, right and iso-left for all three icons. The verifier prints
+1024-front opaque fill (alpha > 0.5) for each requested icon and home, heart,
+gift, chat, clock and success. Home/heart/gift are about 44–50%; non-tower additions
+must reach at least 43.9%. The tower is deliberately tall and gets a separate
+visual review. Keep steam and confetti close and chunky, and inspect the body at 64 px.
+An optional model `FIT_EXCLUDE` tuple leaves named decorative meshes out of the
+rest fit. When used, the fitter caps zoom against every part at every animation
+frame, retaining at least 2.5% margin. Event uses this for two outer confetti balls;
+its still verifier allows those decorations into the normal 8% margin.
+
+`verify_blend.py` checks every animation frame in all five cameras, including the
+maximum extent. `verify.py` also checks every rendered frame for cropped alpha
+and confirms the complete hold matches frame zero. All builds retain 96 samples.
+
+The final sheet follows `data.json` order and can emit a smaller JPEG companion:
+
+```sh
+python3 tools/contact_sheet.py /private/tmp/claude-501/s/209561395558/scratchpad/contact-sheet.png --jpg-width 1600
+```

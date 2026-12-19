@@ -19,21 +19,46 @@ def timed(path,size):
     assert durations[-1]>=480,(path,durations[-1])
     return sum(durations),len(durations)
 
+FILL_REFERENCES=['home','heart','gift','chat','clock','success']
+
+def fill_ratio(id):
+    im=Image.open(ROOT/f'png/front/1024/{id}.png').convert('RGBA')
+    return sum(im.getchannel('A').histogram()[128:])/(im.width*im.height)
+
+def report_fill(ids):
+    print('Front fill (alpha > 0.5):')
+    for id in dict.fromkeys(FILL_REFERENCES+ids):
+        ratio=fill_ratio(id)
+        print(f'  {id}: {ratio:.2%}')
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('ids',nargs='+');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'));a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('ids',nargs='+');p.add_argument('--fill-only',action='store_true');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'));a=p.parse_args()
+    report_fill(a.ids)
+    if a.fill_only:return
     data=json.loads((ROOT/'data.json').read_text());icons={i['id']:i for i in data['icons']};views=[v['id'] for v in data['views']]
     extensions=set(glb(ROOT/'3d/glb/heart.glb')['extensionsUsed'])
     for id in a.ids:
         item=icons[id];meta=json.loads((a.scratch/id/'build.json').read_text());expected=math.ceil((meta['frame_end']+1)*25/30)*40
+        # Tower is intentionally tall; its broad body is reviewed in the style strip.
+        assert fill_ratio(id)>=(.24 if id=='eiffel-tower' else .439),(id,'insufficient front fill',fill_ratio(id))
         for view in views:
             for size in data['sizes']:
                 im=Image.open(ROOT/f'png/{view}/{size}/{id}.png');assert im.mode=='RGBA' and im.size==(size,size)
                 alpha=im.getchannel('A');assert alpha.getextrema()==(0,255)
                 if size==1024:
                     box=alpha.point(lambda x:255 if x>=8 else 0).getbbox()
-                    assert min(box[0],box[1],1024-box[2],1024-box[3])>=65,(id,view,box)
+                    assert min(box[0],box[1],1024-box[2],1024-box[3])>=(20 if meta.get('fit_exclude') else 65),(id,view,box)
             thumb=ROOT/f'thumbs/{view}/{id}.webp';im=Image.open(thumb);assert im.size==(640,640) and im.mode=='RGBA'
             assert 20_000<=thumb.stat().st_size<=25_000,(thumb,thumb.stat().st_size)
+            # Check the maximum rendered extent, including all 15 held frames.
+            frames=sorted((a.scratch/id/'frames'/view).glob('*.png'))
+            assert len(frames)==meta['frame_end']+1,(id,view,'missing raw frames')
+            for frame in frames:
+                alpha=Image.open(frame).getchannel('A')
+                bbox=alpha.point(lambda x:255 if x>=8 else 0).getbbox()
+                assert bbox and min(bbox[0],bbox[1],512-bbox[2],512-bbox[3])>=5,(id,view,frame.name,bbox)
+            first=Image.open(frames[0]).tobytes()
+            assert all(Image.open(frame).tobytes()==first for frame in frames[meta['last_key']:]),(id,view,'hold does not match rest')
             ds=[]
             for fmt in ['webp','gif']:
                 path=ROOT/f'anim/{view}/{id}.{fmt}';duration,n=timed(path,(512,512) if fmt=='webp' else (256,256));assert duration==expected;(ds.append(duration))

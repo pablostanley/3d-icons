@@ -39,6 +39,7 @@ for id in sys.argv[sys.argv.index('--')+1:]:
                         for c in bag.fcurves:
                             assert c.extrapolation=='CONSTANT'
                             frames=[int(k.co.x) for k in c.keyframe_points];assert frames==list(range(frames[-1]+1));maxkey=max(maxkey,frames[-1])
+    assert 55<=maxkey<=80
     assert sc.frame_end==maxkey+15
     def pose(f):
         sc.frame_set(f);bpy.context.view_layer.update()
