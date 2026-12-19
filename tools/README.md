@@ -122,8 +122,10 @@ python3 tools/verify.py success coffee failure empty meeting eiffel-tower arcade
 The strip uses front, right and iso-left for all three icons. The verifier prints
 1024-front opaque fill (alpha > 0.5) for each requested icon and home, heart,
 gift, chat, clock and success. Home/heart/gift are about 44–50%; non-tower additions
-must reach at least 43.9%. The tower must reach 35% and also gets a separate
-visual review. Keep steam and confetti close and chunky, and inspect the body at 64 px.
+must reach at least 43.9%. Phase D prioritizes the Eiffel Tower's 2.4:1.5
+proportions and open arches over fill; the verifier checks a tall front silhouette
+and clear base opening, and reports fill for review. Inspect it at 64 px and beside
+pin and rocket in the 256 px style strip. Keep steam and confetti close and chunky.
 An optional model `FIT_EXCLUDE` tuple leaves named decorative meshes out of the
 rest fit. When used, the fitter caps zoom against every part at every animation
 frame, retaining at least 2.5% margin. Event uses this for four outer confetti pieces;

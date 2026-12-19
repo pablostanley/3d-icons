@@ -1552,40 +1552,40 @@
    "id": "eiffel-tower",
    "title": "Eiffel Tower",
    "tags": "paris france travel landmark tower monument",
-   "look": "an inflated sky-blue Eiffel Tower with rounded arches and cobalt platforms",
+   "look": "a tall amber Eiffel Tower with rounded open arches, warm brown platforms and a red tip",
    "move": "It crouches, hops and sways a little.",
    "files": {
-    "glb": 1185916,
-    "blend": 1130016,
-    "fbx": 1271564,
-    "usdz": 504813,
-    "stl": 13022484
+    "glb": 2048588,
+    "blend": 1968753,
+    "fbx": 2141820,
+    "usdz": 858036,
+    "stl": 22657684
    },
    "anim": {
     "front": {
-     "webp": 580730,
-     "gif": 806358,
-     "webm": 133170
+     "webp": 502638,
+     "gif": 537250,
+     "webm": 111759
     },
     "left": {
-     "webp": 580290,
-     "gif": 866837,
-     "webm": 123351
+     "webp": 543926,
+     "gif": 551824,
+     "webm": 119556
     },
     "right": {
-     "webp": 576634,
-     "gif": 880672,
-     "webm": 119741
+     "webp": 541616,
+     "gif": 559268,
+     "webm": 117494
     },
     "iso-left": {
-     "webp": 615624,
-     "gif": 986565,
-     "webm": 114313
+     "webp": 542678,
+     "gif": 613546,
+     "webm": 111658
     },
     "iso-right": {
-     "webp": 621482,
-     "gif": 1009424,
-     "webm": 112605
+     "webp": 539992,
+     "gif": 619218,
+     "webm": 108697
     }
    }
   },
@@ -1677,63 +1677,63 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 684568480,
+   "bytes": 694450967,
    "files": 1800
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 20838774,
+   "bytes": 20709701,
    "files": 200
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 21050641,
+   "bytes": 20922944,
    "files": 200
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 20590367,
+   "bytes": 20468656,
    "files": 200
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 20427495,
+   "bytes": 20278753,
    "files": 200
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 19377658,
+   "bytes": 19233956,
    "files": 200
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 102284935,
+   "bytes": 101614010,
    "files": 1000
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 296841689,
+   "bytes": 294835013,
    "files": 600
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 285441856,
+   "bytes": 298001944,
    "files": 200
   }
  ]
