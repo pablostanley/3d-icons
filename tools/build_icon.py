@@ -5,6 +5,24 @@ import bpy
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from common import ROOT,VIEWS,fit_cameras
 
+PREVIEW_DIR = Path('/private/tmp/claude-501/s/209561395558/scratchpad/preview')
+
+def render_preview(id, started):
+    """Render only the fitted front into scratch; never save or export the scene."""
+    import numpy as np
+    sc=bpy.context.scene;sc.frame_set(0);sc.camera=bpy.data.objects[VIEWS['front']]
+    PREVIEW_DIR.mkdir(parents=True,exist_ok=True)
+    dst=PREVIEW_DIR/f'{id}.png';sc.render.filepath=str(dst)
+    bpy.ops.render.render(write_still=True)
+    # Measure the saved 8-bit PNG with the same alpha > 0.5 gate as verify.py.
+    im=bpy.data.images.load(str(dst),check_existing=False)
+    pixels=np.empty(len(im.pixels),dtype=np.float32);im.pixels.foreach_get(pixels)
+    fill=float(np.mean(pixels[3::4]>.5));bpy.data.images.remove(im)
+    report={'id':id,'path':str(dst),'resolution':1024,'samples':96,
+            'fill_percent':round(fill*100,4),'seconds':round(time.monotonic()-started,2)}
+    (PREVIEW_DIR/f'{id}.json').write_text(json.dumps(report,indent=2)+'\n')
+    print('PREVIEW COMPLETE',json.dumps(report),flush=True)
+
 def device(mode):
     sc=bpy.context.scene;sc.cycles.device='CPU'
     if mode!='cpu':
@@ -46,8 +64,14 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('id');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'))
     p.add_argument('--device',choices=['auto','cpu','metal'],default='auto');p.add_argument('--stage',choices=['all','stills','animation','export','draft'],default='all')
     p.add_argument('--views',nargs='+',choices=list(VIEWS),default=list(VIEWS));p.add_argument('--resume',action='store_true')
-    args=p.parse_args(sys.argv[sys.argv.index('--')+1:]);started=time.monotonic()
-    mod=importlib.import_module('models.'+args.id);work=args.scratch/args.id;work.mkdir(parents=True,exist_ok=True)
+    p.add_argument('--preview',action='store_true',help='Only a 1024px front in external approval scratch; no scene saves, exports or publishing')
+    argv=sys.argv[sys.argv.index('--')+1:]
+    args=p.parse_args(argv);started=time.monotonic()
+    import re
+    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',args.id):p.error('id must be lowercase letters/numbers separated by hyphens')
+    if args.preview and any(arg.split('=')[0] in {'--stage','--views','--resume'} for arg in argv):
+        p.error('--preview cannot be combined with --stage, --views or --resume')
+    mod=importlib.import_module('models.'+args.id)
     bpy.ops.wm.open_mainfile(filepath=str(ROOT/'3d/blend/home.blend'))
     for o in list(bpy.data.objects):
         if o.type not in {'LIGHT','CAMERA'}:bpy.data.objects.remove(o,do_unlink=True)
@@ -62,6 +86,10 @@ def main():
     sc.cycles.use_animated_seed=False;sc.cycles.seed=0;sc.render.use_persistent_data=True
     sc.view_settings.view_transform='Standard';sc.view_settings.look='None'
     device(args.device);fit_cameras(root,mod.LAST,exclude=getattr(mod,'FIT_EXCLUDE',()));sc.frame_set(0)
+    if args.preview:
+        render_preview(args.id,started)
+        return
+    work=args.scratch/args.id;work.mkdir(parents=True,exist_ok=True)
     bpy.context.preferences.filepaths.save_version=0
     bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'3d/blend'/f'{args.id}.blend'))
     manifest={'id':args.id,'meta':mod.META,'last_key':mod.LAST,'frame_end':sc.frame_end,'fps':30,'device':sc.cycles.device,'fit_exclude':list(getattr(mod,'FIT_EXCLUDE',()))}

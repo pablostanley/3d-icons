@@ -32,6 +32,20 @@ add about 90 seconds. A runtime driver failure should be retried with `cpu`.
 
 ## Work in stages
 
+For look approval without changing any committed assets:
+
+```sh
+tools/build.sh --preview coffee
+```
+
+This builds the model and fits all five cameras normally, then renders **only**
+frame 0 of the front camera at 1024 px / 96 samples. It writes `{id}.png` and a
+JSON report with opaque fill (alpha > 0.5) under
+`/private/tmp/claude-501/s/209561395558/scratchpad/preview/` and exits before any
+Blender save, export, animation, derivative or site update. The equivalent
+Blender argument is `--preview`; it cannot be combined with stage/view/resume
+options. `PUFFY_SCRATCH` does not redirect approval previews.
+
 ```sh
 /opt/homebrew/bin/blender -b --python-exit-code 1 --python tools/build_icon.py -- coffee --stage draft --views front right
 /opt/homebrew/bin/blender -b --python-exit-code 1 --python tools/build_icon.py -- coffee --stage stills
