@@ -1,51 +1,94 @@
-"""A striped party popper with a chunky, returning confetti burst."""
+"""A diagonal party popper with an external fan of chunky confetti."""
 import math
-from common import empty,lathe,sphere,tube,smooth_path,keyframes,interpolate
+from mathutils import Euler, Vector
+from common import empty, lathe, sphere, tube, smooth_path, keyframes, interpolate
 from models.forms import box
-META={'id':'event','title':'Event','tags':'party celebrate celebration confetti popper fun launch','look':'a striped party popper with colorful confetti and curly streamers','move':'It squashes and pops, sending the confetti out for a tumble.'}
-LAST=68
-FIT_EXCLUDE=('event-confetti1','event-confetti6')
+
+META = {'id': 'event', 'title': 'Event',
+        'tags': 'party celebrate celebration confetti popper fun launch',
+        'look': 'a tilted striped party popper bursting with chunky confetti and curly streamers',
+        'move': 'It squashes, pops, and sends the confetti tumbling into a colorful fan.'}
+LAST = 68
+FIT_EXCLUDE = ('event-confetti0', 'event-confetti1', 'event-confetti4', 'event-confetti5')
+
 
 def build():
-    root=empty('event')
-    cone=empty('event-cone-pivot',root)
-    lathe('event-cone',[(.001,-.92),(.13,-.90),(.24,-.72),(.43,-.38),(.63,-.04),(.72,.16),(.73,.25),(.69,.30),(.62,.27),(.58,.18),(.51,.02),(.001,-.08)],'purple',cone,96)
-    for i,(z,r,w) in enumerate([(-.56,.34,.18),(-.15,.58,.20)]):
-        lathe(f'event-band{i}',[(r-.025,z-w/2),(r+.025,z+w/2),(r+.045,z+w/2),(r+.055,z+w/2-.025),(r+.01,z-w/2-.025)],'yellow' if i==0 else 'pink',cone,96)
-    lathe('event-mouth',[(.001,.175),(.53,.175),(.61,.19),(.60,.215),(.001,.215)],'navy',cone,64)
-    pts=[(.665*math.cos(t),.665*math.sin(t),.27) for t in [j*math.tau/64 for j in range(64)]]
-    tube('event-rim',pts,.085,'lilac',cone,20,closed=True)
-    chunks=[(-.54,-.03,.62,'sky','box'),(-.57,.10,.93,'red','ball'),(-.19,.09,.89,'yellow','box'),(.15,-.24,.55,'red','ball'),(.37,.12,.96,'sky','box'),(.58,-.02,.63,'green','box'),(.05,.26,1.01,'pink','ball')]
-    def animate(pivot,loc,index):
-        loc=(loc[0],loc[1],.16+(loc[2]-.16)*.65)
+    root = empty('event')
+    cone = empty('event-cone-pivot', root)
+    lathe('event-cone', [(.001, -1.20), (.11, -1.19), (.21, -1.05),
+                       (.37, -.79), (.56, -.44), (.73, -.10),
+                       (.81, .12), (.81, .23), (.77, .29),
+                       (.71, .25), (.67, -.03), (.53, -.25),
+                       (.30, -.36), (.001, -.38)], 'purple', cone, 96)
+    for i, (z, r, w) in enumerate([(-.76, .39, .19), (-.25, .66, .23)]):
+        lathe(f'event-band{i}', [(r - .07, z - w / 2), (r + .04, z + w / 2),
+                                (r + .075, z + w / 2 + .005),
+                                (r + .085, z + w / 2 - .035),
+                                (r - .025, z - w / 2 - .025)],
+              'yellow' if i == 0 else 'pink', cone, 96)
+    lathe('event-mouth', [(.001, -.33), (.30, -.33), (.45, -.29),
+                         (.44, -.27), (.001, -.27)], 'navy', cone, 64)
+    rim = [(.755 * math.cos(j * math.tau / 80),
+            .755 * math.sin(j * math.tau / 80), .25) for j in range(80)]
+    tube('event-rim', rim, .08, 'lilac', cone, 20, closed=True)
+    for o in cone.children:
+        for v in o.data.vertices:
+            v.co.x *= 1.14
+            v.co.y *= 1.14
+            v.co.z = .25 + (v.co.z - .25) * 1.12
+
+    # All pieces sit beyond the mouth plane, with visible air between cone and fan.
+    chunks = [(-.76, -.08, .78, 'sky', 'box', .22),
+              (-.63, .04, 1.28, 'red', 'ball', .22),
+              (-.25, -.03, 1.25, 'yellow', 'box', .23),
+              (.10, -.25, .78, 'red', 'ball', .22),
+              (.44, .02, 1.27, 'sky', 'box', .22),
+              (.87, -.02, .83, 'green', 'box', .22)]
+
+    def animate(pivot, loc, index):
+        target = Vector((loc[0], loc[1] - .60, loc[2] + .13))
+        origin = Vector((loc[0] * .14, loc[1] * .14, .06))
+
         def pose(f):
-            spread=interpolate(f,[(0,1),(7,.07),(17,1.06),(29,.95),(43,1),(68,1)])
-            x,y,z=loc
-            pos=(x*spread,y*spread,.16+(z-.16)*spread)
-            env=math.sin(math.pi*max(0,min(1,(f-7)/54)))**2
-            rot=(env*(index%3-1)*1.8,env*(1 if index%2 else -1)*2.7,env*1.4)
-            scale=interpolate(f,[(0,1),(7,.15),(17,1.03),(30,1),(68,1)])
-            return pos,rot,(scale,scale,scale)
-        keyframes(pivot,LAST,pose)
-    for i,(x,y,z,color,shape) in enumerate(chunks):
-        p=empty(f'event-confetti{i}-pivot',root,(x,y,z))
-        if shape=='ball':sphere(f'event-confetti{i}',(0,0,0),(.165,.165,.165),color,p)
+            travel = interpolate(f, [(0, 1), (9, 0), (12, 0), (21, 1.05),
+                                     (32, .96), (46, 1), (68, 1)])
+            pos = origin.lerp(target, travel)
+            tumble = interpolate(f, [(0, 0), (9, 0), (21, 1), (34, -.13), (50, 0), (68, 0)])
+            rot = (tumble * (index % 3 - 1) * 1.1,
+                   tumble * (1 if index % 2 else -1) * 2.1,
+                   tumble * .8)
+            scale = interpolate(f, [(0, 1), (9, .12), (12, .12), (21, 1.03), (34, 1), (68, 1)])
+            return pos, rot, (scale, scale, scale)
+
+        keyframes(pivot, LAST, pose)
+
+    for i, (x, y, z, color, shape, radius) in enumerate(chunks):
+        p = empty(f'event-confetti{i}-pivot', root)
+        if shape == 'ball':
+            sphere(f'event-confetti{i}', (0, 0, 0), (radius,) * 3, color, p)
         else:
-            o=box(f'event-confetti{i}',(0,0,0),(.29,.22,.29),color,p,.075)
-            # Bake a slight playful angle into the resting chunks.
-            from mathutils import Euler
-            matrix=Euler((.2,i*.25,.3)).to_matrix()
-            for v in o.data.vertices:v.co=matrix@v.co
-        animate(p,(x,y,z),i)
-    for j,(loc,color,sign) in enumerate([((-.27,-.15,.46),'orange',-1),((.30,.02,.40),'sky',1)]):
-        p=empty(f'event-streamer{j}-pivot',root,loc)
-        path=smooth_path([(0,0,0),(.18*sign,0,.13),(.22*sign,.01,.31),(.08*sign,.02,.41),(-.035*sign,0,.33)],10)
-        tube(f'event-streamer{j}',path,.11,color,p,20)
-        animate(p,loc,8+j)
+            o = box(f'event-confetti{i}', (0, 0, 0), (radius * 1.85, radius * 1.55, radius * 1.85), color, p, .10)
+            matrix = Euler((.14, (i % 3 - 1) * .30, .22)).to_matrix()
+            for v in o.data.vertices:
+                v.co = matrix @ v.co
+        animate(p, (x, y, z), i)
+
+    for j, (loc, color, sign) in enumerate([((-.38, -.08, .68), 'orange', -1),
+                                           ((.43, .18, .67), 'pink', 1)]):
+        p = empty(f'event-streamer{j}-pivot', root)
+        path = smooth_path([(0, 0, 0), (.16 * sign, 0, .15),
+                            (.13 * sign, .01, .35), (-.05 * sign, .02, .43),
+                            (-.20 * sign, 0, .32), (-.14 * sign, 0, .21)], 10)
+        tube(f'event-streamer{j}', path, .10, color, p, 20)
+        animate(p, loc, 6 + j)
+
     def pop(f):
-        s=interpolate(f,[(0,1),(7,.90),(17,1.035),(28,1),(68,1)])
-        sz=interpolate(f,[(0,1),(7,.78),(17,1.04),(28,1),(68,1)])
-        return (0,0,0),(0,0,0),(s,s,sz)
-    keyframes(cone,LAST,pop)
-    keyframes(root,LAST,lambda f:((0,0,0),(.32,.55,-.10),(1,1,1)))
+        s = interpolate(f, [(0, 1), (9, 1.06), (16, .97), (26, 1), (68, 1)])
+        sz = interpolate(f, [(0, 1), (9, .80), (16, 1.055), (26, 1), (68, 1)])
+        recoil = interpolate(f, [(0, 0), (12, 0), (17, -.08), (29, 0), (68, 0)])
+        return (0, 0, recoil), (0, 0, 0), (s, s, sz)
+
+    keyframes(cone, LAST, pop)
+    # Tilt 35 degrees; turn the mouth slightly away from the elevated cameras.
+    keyframes(root, LAST, lambda f: ((0, 0, 0), (-.80, .61, -.08), (1, 1, 1)))
     return root
