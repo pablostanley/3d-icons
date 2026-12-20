@@ -89,7 +89,6 @@ curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
 - [Failure](icon/failure/): id `failure`. A thick puffy red badge with a big white X. It pops up, shakes no and settles. Good for: error, failed, cancel, close, no, wrong, badge.
 - [Empty](icon/empty/): id `empty`. An empty cardboard box with all four flaps open. The flaps open, and the box hops and tips to show there is nothing inside. Good for: box, nothing, no, results, empty, state, package, cardboard.
 - [Meeting](icon/meeting/): id `meeting`. Two colorful person busts beneath a small cream speech bubble. The two busts bob in turn as their speech bubble pops. Good for: team, people, busts, talk, conversation, speech, bubble, collaboration, group, discussion.
-- [Eiffel Tower](icon/eiffel-tower/): id `eiffel-tower`. A tall amber Eiffel Tower with rounded open arches, warm brown platforms and a red tip. It crouches, hops and sways a little. Good for: paris, france, travel, landmark, tower, monument.
 - [Arcade](icon/arcade/): id `arcade`. A purple arcade cabinet with a dark screen and a red joystick. The joystick wiggles, the buttons press and a pixel blinks. Good for: game, gaming, play, retro, cabinet, joystick, pixels.
 - [Event](icon/event/): id `event`. A long purple party cone with a cream band, an open lilac rim and a small arc of confetti. The cone squashes, then pops as confetti bursts out and settles into a colorful arc. Good for: party, celebrate, celebration, confetti, popper, cone, streamer, fun, launch.
 

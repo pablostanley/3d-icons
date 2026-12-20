@@ -43,21 +43,10 @@ def main():
     fill_failures=[]
     for id in a.ids:
         item=icons[id];meta=json.loads((a.scratch/id/'build.json').read_text());expected=math.ceil((meta['frame_end']+1)*25/30)*40
-        if id=='eiffel-tower':
-            # Phase D prioritizes the specified 2.4:1.5 proportions and open arch;
-            # opaque fill remains diagnostic rather than widening the tower.
-            alpha=Image.open(ROOT/f'png/front/1024/{id}.png').getchannel('A')
-            x0,y0,x1,y1=alpha.point(lambda x:255 if x>=128 else 0).getbbox()
-            assert (y1-y0)/(x1-x0)>=1.45,(id,'tower is too squat')
-            cx=(x0+x1)//2
-            assert all(alpha.getpixel((x,y))<128
-                       for x in range(cx-24,cx+25)
-                       for y in range(y1-round((y1-y0)*.16),y1)),(id,'base arch is obscured')
-        else:
-            ratio=fill_ratio(id)
-            if ratio<.439:
-                fill_failures.append((id,ratio))
-                print(f'FILL GATE FAIL {id}: {ratio:.2%} < 43.90%; continuing remaining checks')
+        ratio=fill_ratio(id)
+        if ratio<.439:
+            fill_failures.append((id,ratio))
+            print(f'FILL GATE FAIL {id}: {ratio:.2%} < 43.90%; continuing remaining checks')
         for view in views:
             for size in data['sizes']:
                 im=Image.open(ROOT/f'png/{view}/{size}/{id}.png');assert im.mode=='RGBA' and im.size==(size,size)

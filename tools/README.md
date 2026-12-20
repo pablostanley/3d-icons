@@ -72,8 +72,8 @@ labels. Pass the same option to `verify.py`; it checks that page against HEAD.
 Render the requested ids with `build_icon.py`, then publish them explicitly:
 
 ```sh
-python3 tools/publish.py meeting event coffee --preserve-pages eiffel-tower
-python3 tools/verify.py meeting event coffee --preserve-pages eiffel-tower
+python3 tools/publish.py meeting event coffee
+python3 tools/verify.py meeting event coffee
 ```
 
 Fill failures are reported while the other deliverable/site checks continue;
@@ -143,15 +143,13 @@ After the five stills, compare the new icon at 256 px against two originals:
 
 ```sh
 python3 tools/style_strip.py coffee gift home
-python3 tools/verify.py success coffee failure empty meeting eiffel-tower arcade event --fill-only
+python3 tools/verify.py success coffee failure empty meeting arcade event --fill-only
 ```
 
 The strip uses front, right and iso-left for all three icons. The verifier prints
 1024-front opaque fill (alpha > 0.5) for each requested icon and home, heart,
-gift, chat, clock and success. Home/heart/gift are about 44–50%; non-tower additions
-must reach at least 43.9%. Phase D prioritizes the Eiffel Tower's 2.4:1.5
-proportions and open arches over fill; the verifier checks a tall front silhouette
-and clear base opening, and reports fill for review. Inspect it at 64 px and beside
+gift, chat, clock and success. Home/heart/gift are about 44–50%; additions
+must reach at least 43.9%. Inspect it at 64 px and beside
 pin and rocket in the 256 px style strip. Keep steam and confetti close and chunky.
 An optional model `FIT_EXCLUDE` tuple leaves named decorative meshes out of the
 rest fit. When used, the fitter caps zoom against every part at every animation
@@ -167,3 +165,9 @@ The final sheet follows `data.json` order and can emit a smaller JPEG companion:
 ```sh
 python3 tools/contact_sheet.py /private/tmp/claude-501/s/209561395558/scratchpad/contact-sheet.png --jpg-width 1600
 ```
+
+## Archived models
+
+`tools/models/archive/` keeps model scripts that were dropped from the set
+(eiffel-tower, December 2026). They are not built or published; move one back
+into `tools/models/` to revive it.

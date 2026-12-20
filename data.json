@@ -1549,47 +1549,6 @@
    }
   },
   {
-   "id": "eiffel-tower",
-   "title": "Eiffel Tower",
-   "tags": "paris france travel landmark tower monument",
-   "look": "a tall amber Eiffel Tower with rounded open arches, warm brown platforms and a red tip",
-   "move": "It crouches, hops and sways a little.",
-   "files": {
-    "glb": 2048588,
-    "blend": 1968753,
-    "fbx": 2141820,
-    "usdz": 858036,
-    "stl": 22657684
-   },
-   "anim": {
-    "front": {
-     "webp": 502638,
-     "gif": 537250,
-     "webm": 111759
-    },
-    "left": {
-     "webp": 543926,
-     "gif": 551824,
-     "webm": 119556
-    },
-    "right": {
-     "webp": 541616,
-     "gif": 559268,
-     "webm": 117494
-    },
-    "iso-left": {
-     "webp": 542678,
-     "gif": 613546,
-     "webm": 111658
-    },
-    "iso-right": {
-     "webp": 539992,
-     "gif": 619218,
-     "webm": 108697
-    }
-   }
-  },
-  {
    "id": "arcade",
    "title": "Arcade",
    "tags": "game gaming play retro cabinet joystick pixels",
