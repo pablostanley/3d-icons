@@ -1387,41 +1387,41 @@
   {
    "id": "coffee",
    "title": "Coffee",
-   "tags": "cafe cup drink espresso morning hot steam",
-   "look": "a red coffee cup on a cream saucer, with two puffy curls of steam",
+   "tags": "cafe cup mug saucer drink espresso morning hot steam",
+   "look": "a tall round red coffee cup with a small handle, cream saucer and two short steam curls",
    "move": "It gives a warm wiggle as the steam rises and sways.",
    "files": {
-    "glb": 352232,
-    "blend": 356226,
-    "fbx": 428140,
-    "usdz": 144850,
-    "stl": 3775284
+    "glb": 296948,
+    "blend": 301601,
+    "fbx": 369644,
+    "usdz": 120811,
+    "stl": 3166484
    },
    "anim": {
     "front": {
-     "webp": 756284,
-     "gif": 1013205,
-     "webm": 146771
+     "webp": 710044,
+     "gif": 1004587,
+     "webm": 140000
     },
     "left": {
-     "webp": 723432,
-     "gif": 1042932,
-     "webm": 118782
+     "webp": 641054,
+     "gif": 984514,
+     "webm": 108410
     },
     "right": {
-     "webp": 700704,
-     "gif": 1029716,
-     "webm": 117160
+     "webp": 647446,
+     "gif": 987677,
+     "webm": 107113
     },
     "iso-left": {
-     "webp": 727600,
-     "gif": 1153612,
-     "webm": 91441
+     "webp": 649914,
+     "gif": 1123831,
+     "webm": 81649
     },
     "iso-right": {
-     "webp": 714782,
-     "gif": 1115556,
-     "webm": 89799
+     "webp": 651990,
+     "gif": 1123106,
+     "webm": 80614
     }
    }
   },
@@ -1510,41 +1510,41 @@
   {
    "id": "meeting",
    "title": "Meeting",
-   "tags": "team people talk collaboration group table discussion",
-   "look": "three colorful people around a round cream table",
-   "move": "They bob one at a time, taking turns talking.",
+   "tags": "team people busts talk conversation speech bubble collaboration group discussion",
+   "look": "two colorful person busts beneath a small cream speech bubble",
+   "move": "The two busts bob in turn as their speech bubble pops.",
    "files": {
-    "glb": 327708,
-    "blend": 188560,
-    "fbx": 448764,
-    "usdz": 68197,
-    "stl": 3187284
+    "glb": 909100,
+    "blend": 640710,
+    "fbx": 919820,
+    "usdz": 310502,
+    "stl": 9298084
    },
    "anim": {
     "front": {
-     "webp": 266110,
-     "gif": 703324,
-     "webm": 55470
+     "webp": 445140,
+     "gif": 690223,
+     "webm": 104273
     },
     "left": {
-     "webp": 244498,
-     "gif": 752818,
-     "webm": 51315
+     "webp": 424022,
+     "gif": 640254,
+     "webm": 92428
     },
     "right": {
-     "webp": 241638,
-     "gif": 756448,
-     "webm": 49972
+     "webp": 435500,
+     "gif": 656507,
+     "webm": 93483
     },
     "iso-left": {
-     "webp": 223100,
-     "gif": 768906,
-     "webm": 43925
+     "webp": 353738,
+     "gif": 590067,
+     "webm": 74321
     },
     "iso-right": {
-     "webp": 219998,
-     "gif": 789059,
-     "webm": 42516
+     "webp": 391990,
+     "gif": 629499,
+     "webm": 84817
     }
    }
   },
@@ -1633,41 +1633,41 @@
   {
    "id": "event",
    "title": "Event",
-   "tags": "party celebrate celebration confetti popper fun launch",
-   "look": "a tilted striped party popper bursting with chunky confetti and curly streamers",
-   "move": "It squashes, pops, and sends the confetti tumbling into a colorful fan.",
+   "tags": "party celebrate celebration confetti popper cone streamer fun launch",
+   "look": "a long purple party cone with a cream band, an open lilac rim and a small arc of confetti",
+   "move": "The cone squashes, then pops as confetti bursts out and settles into a colorful arc.",
    "files": {
-    "glb": 395948,
-    "blend": 324243,
-    "fbx": 583644,
-    "usdz": 147905,
-    "stl": 3688084
+    "glb": 343764,
+    "blend": 316140,
+    "fbx": 497660,
+    "usdz": 143729,
+    "stl": 3074484
    },
    "anim": {
     "front": {
-     "webp": 523366,
-     "gif": 677738,
-     "webm": 159722
+     "webp": 443802,
+     "gif": 497827,
+     "webm": 140803
     },
     "left": {
-     "webp": 538882,
-     "gif": 595420,
-     "webm": 183897
+     "webp": 451748,
+     "gif": 741451,
+     "webm": 119275
     },
     "right": {
-     "webp": 394206,
-     "gif": 527597,
-     "webm": 114039
+     "webp": 376866,
+     "gif": 440047,
+     "webm": 123868
     },
     "iso-left": {
-     "webp": 585132,
-     "gif": 638949,
-     "webm": 194539
+     "webp": 456510,
+     "gif": 966061,
+     "webm": 100725
     },
     "iso-right": {
-     "webp": 343096,
-     "gif": 447495,
-     "webm": 111853
+     "webp": 354366,
+     "gif": 467309,
+     "webm": 112831
     }
    }
   }
@@ -1677,63 +1677,63 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 694450967,
+   "bytes": 699492823,
    "files": 1800
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 20709701,
+   "bytes": 20475863,
    "files": 200
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 20922944,
+   "bytes": 20719905,
    "files": 200
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 20468656,
+   "bytes": 20239871,
    "files": 200
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 20278753,
+   "bytes": 20078499,
    "files": 200
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 19233956,
+   "bytes": 19094420,
    "files": 200
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 101614010,
+   "bytes": 100608558,
    "files": 1000
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 294835013,
+   "bytes": 294589909,
    "files": 600
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 298001944,
+   "bytes": 304294356,
    "files": 200
   }
  ]

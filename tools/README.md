@@ -66,6 +66,19 @@ without publishing incomplete metadata. `--site-only success coffee` refreshes
 the named icons' exact sizes and pages from their existing outputs/manifests.
 With no ids, it only reconciles the site from `data.json`.
 
+When another session owns an icon's outputs, pass `--preserve-pages {other-id}`
+to `publish.py` to leave that existing icon page untouched, including its pack
+labels. Pass the same option to `verify.py`; it checks that page against HEAD.
+Render the requested ids with `build_icon.py`, then publish them explicitly:
+
+```sh
+python3 tools/publish.py meeting event coffee --preserve-pages eiffel-tower
+python3 tools/verify.py meeting event coffee --preserve-pages eiffel-tower
+```
+
+Fill failures are reported while the other deliverable/site checks continue;
+verification still exits nonzero if any requested icon falls below its fill gate.
+
 ## Add a model
 
 Add `tools/models/{id}.py` with:

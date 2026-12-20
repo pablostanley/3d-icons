@@ -57,7 +57,7 @@ def pack_labels(text,data):
         text=re.sub(pat,sub,text,flags=re.S)
     return text
 
-def integrate(data,new_ids=()):
+def integrate(data,new_ids=(),preserve_pages=()):
     update_packs(data)
     (ROOT/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
     count=len(data['icons']);ids=[i['id'] for i in data['icons']]
@@ -91,6 +91,7 @@ def integrate(data,new_ids=()):
         index=re.sub(r'(src="app\.js\?v=)[^"]+',lambda m:m[1]+version,index)
     path.write_text(index)
     for i in data['icons']:
+        if i['id'] in preserve_pages:continue
         p=ROOT/'icon'/i['id']/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(page(i,data) if i['id'] in new_ids or not p.exists() else pack_labels(p.read_text(),data))
     p=ROOT/'README.md';p.write_text(re.sub(r'\d+ icons so far',f'{count} icons so far',p.read_text()))

@@ -104,7 +104,10 @@ def metadata(id,work):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('ids',nargs='*');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'))
-    p.add_argument('--site-only',action='store_true');p.add_argument('--stills-only',action='store_true');args=p.parse_args()
+    p.add_argument('--site-only',action='store_true');p.add_argument('--stills-only',action='store_true')
+    p.add_argument('--preserve-pages',nargs='+',default=[],help='Leave these existing icon pages untouched during site integration')
+    args=p.parse_args()
+    if set(args.ids)&set(args.preserve_pages):p.error('Cannot publish an icon while preserving its page')
     data=json.loads((ROOT/'data.json').read_text())
     for id in args.ids:
         work=args.scratch/id;manifest=json.loads((work/'build.json').read_text())
@@ -115,6 +118,6 @@ def main():
             entry=metadata(id,work);existing=next((i for i,x in enumerate(data['icons']) if x['id']==id),None)
             if existing is None:data['icons'].append(entry)
             else:data['icons'][existing]=entry
-    if not args.stills_only:integrate(data,args.ids)
+    if not args.stills_only:integrate(data,args.ids,preserve_pages=args.preserve_pages)
 
 if __name__=='__main__':main()

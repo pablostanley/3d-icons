@@ -32,11 +32,15 @@ def report_fill(ids):
         print(f'  {id}: {ratio:.2%}')
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('ids',nargs='+');p.add_argument('--fill-only',action='store_true');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'));a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('ids',nargs='+');p.add_argument('--fill-only',action='store_true');p.add_argument('--scratch',type=Path,default=Path('/private/tmp/puffy-build'))
+    p.add_argument('--preserve-pages',nargs='+',default=[],help='Require these unrelated icon pages to match HEAD, including pack labels')
+    a=p.parse_args()
+    if set(a.ids)&set(a.preserve_pages):p.error('Cannot verify a rebuilt icon while preserving its page')
     report_fill(a.ids)
     if a.fill_only:return
     data=json.loads((ROOT/'data.json').read_text());icons={i['id']:i for i in data['icons']};views=[v['id'] for v in data['views']]
     extensions=set(glb(ROOT/'3d/glb/heart.glb')['extensionsUsed'])
+    fill_failures=[]
     for id in a.ids:
         item=icons[id];meta=json.loads((a.scratch/id/'build.json').read_text());expected=math.ceil((meta['frame_end']+1)*25/30)*40
         if id=='eiffel-tower':
@@ -50,7 +54,10 @@ def main():
                        for x in range(cx-24,cx+25)
                        for y in range(y1-round((y1-y0)*.16),y1)),(id,'base arch is obscured')
         else:
-            assert fill_ratio(id)>=.439,(id,'insufficient front fill',fill_ratio(id))
+            ratio=fill_ratio(id)
+            if ratio<.439:
+                fill_failures.append((id,ratio))
+                print(f'FILL GATE FAIL {id}: {ratio:.2%} < 43.90%; continuing remaining checks')
         for view in views:
             for size in data['sizes']:
                 im=Image.open(ROOT/f'png/{view}/{size}/{id}.png');assert im.mode=='RGBA' and im.size==(size,size)
@@ -111,7 +118,9 @@ def main():
     # Original reference pages may only differ in their pack-size label.
     for id in icons.keys()-set(a.ids):
         old=subprocess.check_output(['git','show',f'HEAD:icon/{id}/index.html'],cwd=ROOT,text=True)
-        assert (ROOT/f'icon/{id}/index.html').read_text()==pack_labels(old,data),id
+        expected_page=old if id in a.preserve_pages else pack_labels(old,data)
+        assert (ROOT/f'icon/{id}/index.html').read_text()==expected_page,id
     print(f'Site: {len(icons)} icons, pack sums/counts correct, original page content preserved')
+    assert not fill_failures,('Front fill gate failed; all other checks passed',fill_failures)
 
 if __name__=='__main__':main()
