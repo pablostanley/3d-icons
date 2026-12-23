@@ -44,8 +44,11 @@ def pack_paths(pack,data):
     return paths
 
 def update_packs(data):
+    # tools/zips.py records the real download sizes; keep them while the contents match.
     for p in data['packs']:
-        paths=pack_paths(p['id'],data);p['files']=len(paths);p['bytes']=sum(x.stat().st_size for x in paths)
+        paths=pack_paths(p['id'],data);zipped=ROOT/p['file']
+        p['files']=len(paths)
+        if zipped.exists():p['bytes']=zipped.stat().st_size
 
 def pack_labels(text,data):
     # Only rewrite labels on links to packs; don't touch any icon metadata.
@@ -64,7 +67,7 @@ def integrate(data,new_ids=(),preserve_pages=()):
     app_path=ROOT/'app.js';app=app_path.read_text();m=re.search(r"const ORDER = '([^']+)'",app)
     order=[id for id in m[1].split() if id in ids]+[id for id in ids if id not in m[1].split()]
     # Related icons sit together even when they are published in separate batches.
-    for anchor,group in [('shield',['success','failure','empty']),('chat',['meeting']),('clock',['coffee']),('play',['arcade']),('calendar',['event'])]:
+    for anchor,group in [('shield',['success','failure','empty']),('chat',['meeting']),('mail',['send']),('clock',['coffee']),('play',['arcade']),('calendar',['event'])]:
         present=[id for id in group if id in ids]
         order=[id for id in order if id not in present]
         at=order.index(anchor)+1

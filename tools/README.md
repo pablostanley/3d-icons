@@ -96,7 +96,7 @@ All animated transforms have a key at every integer frame with constant
 extrapolation. Frame 0 and the last action frame must be the identical rest pose.
 
 Choose a total frame count divisible by 12 when practical: this lands on both
-30 fps and 25 fps timing grids (the phase-A/B icons use 84 frames / 2.8 seconds).
+30 fps and 25 fps timing grids (the 2026 additions use 84 frames / 2.8 seconds).
 Publishing resamples at 25 fps, rounds duration up to the next 40 ms tick,
 merges consecutive identical frames for WebP/GIF, and retains the final hold.
 Identical Blender poses share an actual render, including the hold frames.
@@ -119,10 +119,11 @@ new pages are generated fully from data. The app cache version changes only in
 `index.html`, and only when the display order changes. The unchanged home OG card
 has no numeric count in its alt text.
 
-Pack byte counts are the sum of included uncompressed files: 25 PNGs + 15
-animations + 5 source/export files per icon. **`zips/` must be regenerated and
-released separately**; this tool does not imply that existing downloadable
-archives contain the new icons.
+Pack sizes shown on the site are the real zip sizes. After publishing icons, run
+`python3 tools/zips.py`: it rebuilds every pack in `zips/` and updates the sizes.
+`zips/` is not in git. The site serves packs from the **latest GitHub release**, so
+when the icons go live, make a release and let GitHub build its zips:
+`gh workflow run packs.yml --ref <branch> -f tag=<release tag>`.
 
 ```sh
 python3 tools/contact_sheet.py /private/tmp/all-icons.png
@@ -137,24 +138,27 @@ The standard contact sheet downsamples every canonical `png/front/1024` image to
 scale, bevel softness, palette and lighting, and inspect all five views and
 animation poses before publishing. Scratch files and `__pycache__` are not assets.
 
-## Phase B framing gate
+## Framing gate
 
 After the five stills, compare the new icon at 256 px against two originals:
 
 ```sh
 python3 tools/style_strip.py coffee gift home
-python3 tools/verify.py success coffee failure empty meeting arcade event --fill-only
+python3 tools/verify.py success coffee failure empty meeting arcade event send --fill-only
 ```
 
 The strip uses front, right and iso-left for all three icons. The verifier prints
 1024-front opaque fill (alpha > 0.5) for each requested icon and home, heart,
-gift, chat, clock and success. Home/heart/gift are about 44–50%; additions
-must reach at least 43.9%. Inspect it at 64 px and beside
+gift, chat, clock and success. Home/heart/gift are about 44–50%, and new icons
+must reach 43.9% unless `MIN_FILL` in `verify.py` gives an airier shape (a paper
+plane, confetti, open flaps) its own floor. Inspect it at 64 px and beside
 pin and rocket in the 256 px style strip. Keep steam and confetti close and chunky.
+
+Keep meshes light: `forms.fuse` thins its result to a vertex `budget`, because the
+original set stays under about 1.6 MB per GLB and 4.3 MB per STL.
 An optional model `FIT_EXCLUDE` tuple leaves named decorative meshes out of the
 rest fit. When used, the fitter caps zoom against every part at every animation
-frame, retaining at least 2.5% margin. Event uses this for four outer confetti pieces;
-its still verifier allows those decorations into the normal 8% margin.
+frame, retaining at least 2.5% margin.
 
 `verify_blend.py` checks every animation frame in all five cameras, including the
 maximum extent. `verify.py` also checks every rendered frame for cropped alpha

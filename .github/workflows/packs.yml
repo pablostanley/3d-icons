@@ -1,4 +1,4 @@
-# Builds the big zips from the files in this repo and puts them on a release.
+# Builds every zip from the files in this repo and puts them on a release.
 # The site's /zips/* links go to the latest release.
 name: Packs
 on:
@@ -7,7 +7,6 @@ on:
       tag:
         description: Release to add the zips to
         required: true
-        default: v1.0.0
 permissions:
   contents: write
 jobs:
@@ -16,23 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build
-        run: |
-          set -euo pipefail
-          mkdir -p out pack/animated
-          cp .github/pack/README.txt LICENSE.txt pack/
-          cp -r png 3d pack/
-          for f in webp gif webm; do
-            for a in anim/*/; do
-              a=$(basename "$a"); mkdir -p "pack/animated/$f/$a"
-              cp anim/$a/*.$f "pack/animated/$f/$a/"
-            done
-          done
-          cd pack
-          Z="zip -q -r -X -D -6 -n .png:.webp:.gif:.webm:.usdz"
-          $Z ../out/puffy-icons-3d.zip README.txt LICENSE.txt 3d
-          $Z ../out/puffy-icons-animated.zip README.txt LICENSE.txt animated
-          $Z ../out/puffy-icons-everything.zip README.txt LICENSE.txt png animated 3d
-          ls -l ../out
+        run: python3 tools/zips.py --out out
       - name: Upload
         env:
           GH_TOKEN: ${{ github.token }}
