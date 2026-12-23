@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- head: made by seo.py -->
+<title>${title} 3D icon: free PNG, GIF and 3D files</title>
+<meta name="description" content="Free ${lower_title} 3D icon: ${look}. PNG, GIF, WebP, GLB and Blender files, from five angles. No credit needed.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://3d-icons.pablostanley.com/icon/${id}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Puffy 3D icons">
+<meta property="og:title" content="${title} 3D icon">
+<meta property="og:description" content="Free ${lower_title} 3D icon: ${look}. PNG, GIF, WebP, GLB and Blender files, from five angles. No credit needed.">
+<meta property="og:url" content="https://3d-icons.pablostanley.com/icon/${id}/">
+<meta property="og:image" content="https://3d-icons.pablostanley.com/preview/${id}.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${title} 3D icon: ${look}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@pablostanley">
+<meta name="author" content="Pablo Stanley">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="256x256" href="../../png/right/256/heart.png">
+<link rel="apple-touch-icon" href="../../favicon/apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="alternate" type="text/plain" title="For AI tools" href="../../llms.txt">
+<link rel="preload" as="image" href="../../thumbs/right/${id}.webp">
+<script type="application/ld+json">${structured}</script>
+<!-- /head -->
+<meta name="theme-color" content="#e6e2df" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191716" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..800&display=swap">
+<link rel="stylesheet" href="../../style.css?v=fb661d7f">
+<link rel="preload" href="../../data.json" as="fetch" crossorigin>
+<script type="importmap">{"imports":{"three":"../../lib/three.module.js"}}</script>
+<script type="module" src="../../app.js?v=4ce14c15"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#icons">Skip to the icons</a>
+
+<header class="poster" id="top">
+  <div class="poster-grid" id="poster">
+    <div class="pitch">
+      <h2 class="title"><span>Puffy</span> <span>3D icons</span> <span>for your site</span></h2>
+      <p id="lead">Free PNGs, animations and 3D files, from five angles.</p>
+      <div class="pitch-do">
+        <a class="btn" id="get-all" href="../../zips/puffy-icons-everything.zip" download><span>Download everything</span><small>${pack_size}</small></a>
+        <a class="link" href="#packs">or pick a smaller pack</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="icons" id="icons" aria-labelledby="icons-title">
+    <h2 id="icons-title">Which way should they face?</h2>
+    <div class="bar" id="bar">
+      <div id="wall-angles"></div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <span class="sr">Search icons</span>
+        <input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      </label>
+    </div>
+    <ul class="wall" id="wall"></ul>
+    <div class="none" id="none" hidden>
+      <span id="none-toy"></span>
+      <div><p id="none-text"></p><button class="btn soft" id="none-reset" type="button">Show all of them</button></div>
+    </div>
+    <p class="sr" id="found" role="status"></p>
+    <div class="oops" id="oops" role="alert" hidden>
+      <p>The icons didn't load... try again?</p>
+      <button class="btn" type="button" onclick="location.reload()">Reload the page</button>
+    </div>
+  </section>
+
+  <section class="packs" id="packs" aria-labelledby="packs-title">
+    <h2 id="packs-title">Packs</h2>
+    <p>Get everything, or only the part you need.</p>
+    <div class="pack-grid" id="pack-grid"></div>
+  </section>
+</main>
+
+<footer>
+  <p>That's all of them.</p>
+  <a class="link" href="#top">Back to the top</a>
+  <p class="by">By Pablo Stanley, also on <a class="link" href="https://pablostanley.substack.com/" target="_blank" rel="me noopener">Substack</a> and <a class="link" href="https://x.com/pablostanley" target="_blank" rel="me noopener">Twitter</a></p>
+  <p class="rights">Use them for anything, paid work too. No credit needed. <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="license noopener">CC0 license</a></p>
+</footer>
+
+<dialog open class="detail" id="detail" aria-labelledby="d-name" tabindex="-1">
+  <div class="stage" id="stage">
+    <div class="view3d" id="view3d">
+      <img class="still" id="still" alt="${title} 3D icon: ${look}" draggable="false" width="640" height="640" src="../../thumbs/right/${id}.webp">
+      <canvas id="canvas" role="img"></canvas>
+    </div>
+    <p class="hint" id="hint">Drag it to spin</p>
+    <button class="round" id="playing" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8.6 5.6v12.8a1 1 0 0 0 1.5.86l10.6-6.4a1 1 0 0 0 0-1.72L10.1 4.74a1 1 0 0 0-1.5.86Z"/><g class="i-pause"><rect x="6.5" y="5" width="4" height="14" rx="1.6"/><rect x="13.5" y="5" width="4" height="14" rx="1.6"/></g></svg></button>
+  </div>
+
+  <div class="side" id="side">
+    <h1 class="name" id="d-name">${title}</h1>
+
+    <section aria-labelledby="d-angle">
+      <div class="head"><h3 id="d-angle">Angle</h3><span id="own-angle"></span></div>
+      <div id="angles"><fieldset class="choose angles"><legend class="sr">Camera angle</legend><i class="pill"></i><label><input type="radio" name="angle" value="front"><img alt="" width="48" height="48" draggable="false" src="../../png/front/128/${id}.png"><span>Front</span></label><label><input type="radio" name="angle" value="left"><img alt="" width="48" height="48" draggable="false" src="../../png/left/128/${id}.png"><span>3/4 L</span></label><label><input type="radio" name="angle" value="right"><img alt="" width="48" height="48" draggable="false" src="../../png/right/128/${id}.png"><span>3/4 R</span></label><label><input type="radio" name="angle" value="iso-left"><img alt="" width="48" height="48" draggable="false" src="../../png/iso-left/128/${id}.png"><span>Isometric L</span></label><label><input type="radio" name="angle" value="iso-right"><img alt="" width="48" height="48" draggable="false" src="../../png/iso-right/128/${id}.png"><span>Isometric R</span></label></fieldset></div>
+    </section>
+
+    <section aria-labelledby="d-png">
+      <div class="head"><h3 id="d-png">PNG</h3><span id="png-angle">3/4 R</span></div>
+      <div id="sizes"><fieldset class="choose nums"><legend class="sr">PNG size in pixels</legend><i class="pill"></i><label><input type="radio" name="size" value="64"><span>64</span></label><label><input type="radio" name="size" value="128"><span>128</span></label><label><input type="radio" name="size" value="256"><span>256</span></label><label><input type="radio" name="size" value="512"><span>512</span></label><label><input type="radio" name="size" value="1024"><span>1024</span></label></fieldset></div>
+      <a class="btn wide" id="get-png" href="../../png/right/512/${id}.png" download="${id}-3-4-right-512.png"><span>Download PNG</span><small>512 px</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10.5m-4.7-4.5 4.7 4.7 4.7-4.7M5.5 19.5h13"/></svg></a>
+      <p class="note" id="png-note" hidden>Made in your browser, from your angle.</p>
+    </section>
+
+    <section aria-labelledby="d-anim" id="anim-part">
+      <div class="head"><h3 id="d-anim">Animated</h3><span id="anim-angle">3/4 R</span></div>
+      <ul class="files" id="anim-files">${anim_files}</ul>
+    </section>
+
+    <section aria-labelledby="d-3d" id="model-part">
+      <div class="head"><h3 id="d-3d">3D files</h3></div>
+      <ul class="files" id="model-files">${model_files}</ul>
+    </section>
+
+    <noscript><section><p>${title} 3D icon: ${look}. ${move}</p><ul><li>Front: <a class="link" href="../../png/front/64/${id}.png">64 px</a>, <a class="link" href="../../png/front/128/${id}.png">128 px</a>, <a class="link" href="../../png/front/256/${id}.png">256 px</a>, <a class="link" href="../../png/front/512/${id}.png">512 px</a>, <a class="link" href="../../png/front/1024/${id}.png">1024 px</a>, <a class="link" href="../../anim/front/${id}.webp">WebP</a>, <a class="link" href="../../anim/front/${id}.gif">GIF</a>, <a class="link" href="../../anim/front/${id}.webm">WebM</a></li><li>3/4 L: <a class="link" href="../../png/left/64/${id}.png">64 px</a>, <a class="link" href="../../png/left/128/${id}.png">128 px</a>, <a class="link" href="../../png/left/256/${id}.png">256 px</a>, <a class="link" href="../../png/left/512/${id}.png">512 px</a>, <a class="link" href="../../png/left/1024/${id}.png">1024 px</a>, <a class="link" href="../../anim/left/${id}.webp">WebP</a>, <a class="link" href="../../anim/left/${id}.gif">GIF</a>, <a class="link" href="../../anim/left/${id}.webm">WebM</a></li><li>3/4 R: <a class="link" href="../../png/right/64/${id}.png">64 px</a>, <a class="link" href="../../png/right/128/${id}.png">128 px</a>, <a class="link" href="../../png/right/256/${id}.png">256 px</a>, <a class="link" href="../../png/right/512/${id}.png">512 px</a>, <a class="link" href="../../png/right/1024/${id}.png">1024 px</a>, <a class="link" href="../../anim/right/${id}.webp">WebP</a>, <a class="link" href="../../anim/right/${id}.gif">GIF</a>, <a class="link" href="../../anim/right/${id}.webm">WebM</a></li><li>Isometric L: <a class="link" href="../../png/iso-left/64/${id}.png">64 px</a>, <a class="link" href="../../png/iso-left/128/${id}.png">128 px</a>, <a class="link" href="../../png/iso-left/256/${id}.png">256 px</a>, <a class="link" href="../../png/iso-left/512/${id}.png">512 px</a>, <a class="link" href="../../png/iso-left/1024/${id}.png">1024 px</a>, <a class="link" href="../../anim/iso-left/${id}.webp">WebP</a>, <a class="link" href="../../anim/iso-left/${id}.gif">GIF</a>, <a class="link" href="../../anim/iso-left/${id}.webm">WebM</a></li><li>Isometric R: <a class="link" href="../../png/iso-right/64/${id}.png">64 px</a>, <a class="link" href="../../png/iso-right/128/${id}.png">128 px</a>, <a class="link" href="../../png/iso-right/256/${id}.png">256 px</a>, <a class="link" href="../../png/iso-right/512/${id}.png">512 px</a>, <a class="link" href="../../png/iso-right/1024/${id}.png">1024 px</a>, <a class="link" href="../../anim/iso-right/${id}.webp">WebP</a>, <a class="link" href="../../anim/iso-right/${id}.gif">GIF</a>, <a class="link" href="../../anim/iso-right/${id}.webm">WebM</a></li></ul><p><a class="link" href="../../">See all the icons</a></p></section></noscript>
+    <div class="all"><button class="btn wide soft" id="get-zip" type="button"><i class="fill"></i><span>Download all of it</span><small>one zip</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10.5m-4.7-4.5 4.7 4.7 4.7-4.7M5.5 19.5h13"/></svg></button></div>
+    <p class="sr" id="zip-status" role="status"></p>
+  </div>
+
+  <div class="nav">
+    <button class="round" id="prev" type="button" aria-label="Previous icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 5.5 7.7 12l6.5 6.5"/></svg></button>
+    <button class="round" id="next" type="button" aria-label="Next icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 5.5 16.3 12l-6.5 6.5"/></svg></button>
+    <button class="round" id="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>
