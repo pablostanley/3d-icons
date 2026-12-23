@@ -1347,81 +1347,40 @@
    "id": "success",
    "title": "Success",
    "tags": "check done complete approved yes badge",
-   "look": "a thick puffy green badge with a big white check",
+   "look": "a thick green coin with a soft inner ring and a chunky white check",
    "move": "It pops up and the check gives a little bounce.",
    "files": {
-    "glb": 152148,
-    "blend": 197627,
-    "fbx": 176092,
-    "usdz": 57193,
-    "stl": 1605684
+    "glb": 153880,
+    "blend": 192360,
+    "fbx": 177724,
+    "usdz": 58492,
+    "stl": 1608084
    },
    "anim": {
     "front": {
-     "webp": 392196,
-     "gif": 1108135,
-     "webm": 73678
+     "webp": 419994,
+     "gif": 1187735,
+     "webm": 75072
     },
     "left": {
-     "webp": 358744,
-     "gif": 1015153,
-     "webm": 70889
+     "webp": 381496,
+     "gif": 1068363,
+     "webm": 78190
     },
     "right": {
-     "webp": 368916,
-     "gif": 991881,
-     "webm": 67263
+     "webp": 388252,
+     "gif": 1041040,
+     "webm": 76121
     },
     "iso-left": {
-     "webp": 326762,
-     "gif": 937987,
-     "webm": 66452
+     "webp": 351496,
+     "gif": 957920,
+     "webm": 76095
     },
     "iso-right": {
-     "webp": 352266,
-     "gif": 955202,
-     "webm": 64767
-    }
-   }
-  },
-  {
-   "id": "coffee",
-   "title": "Coffee",
-   "tags": "cafe cup mug saucer drink espresso morning hot steam",
-   "look": "a tall round red coffee cup with a small handle, cream saucer and two short steam curls",
-   "move": "It gives a warm wiggle as the steam rises and sways.",
-   "files": {
-    "glb": 296948,
-    "blend": 301601,
-    "fbx": 369644,
-    "usdz": 120811,
-    "stl": 3166484
-   },
-   "anim": {
-    "front": {
-     "webp": 710044,
-     "gif": 1004587,
-     "webm": 140000
-    },
-    "left": {
-     "webp": 641054,
-     "gif": 984514,
-     "webm": 108410
-    },
-    "right": {
-     "webp": 647446,
-     "gif": 987677,
-     "webm": 107113
-    },
-    "iso-left": {
-     "webp": 649914,
-     "gif": 1123831,
-     "webm": 81649
-    },
-    "iso-right": {
-     "webp": 651990,
-     "gif": 1123106,
-     "webm": 80614
+     "webp": 373374,
+     "gif": 947864,
+     "webm": 76543
     }
    }
   },
@@ -1429,40 +1388,40 @@
    "id": "failure",
    "title": "Failure",
    "tags": "error failed cancel close no wrong badge",
-   "look": "a thick puffy red badge with a big white X",
+   "look": "a thick red coin with a soft inner ring and a chunky white X",
    "move": "It pops up, shakes no and settles.",
    "files": {
-    "glb": 311860,
-    "blend": 351147,
-    "fbx": 315388,
-    "usdz": 123920,
-    "stl": 3391284
+    "glb": 317624,
+    "blend": 392065,
+    "fbx": 351772,
+    "usdz": 145476,
+    "stl": 3958284
    },
    "anim": {
     "front": {
-     "webp": 707422,
-     "gif": 1290739,
-     "webm": 123027
+     "webp": 650802,
+     "gif": 1270633,
+     "webm": 94518
     },
     "left": {
-     "webp": 649938,
-     "gif": 1167715,
-     "webm": 112979
+     "webp": 603996,
+     "gif": 1150375,
+     "webm": 108850
     },
     "right": {
-     "webp": 659062,
-     "gif": 1198164,
-     "webm": 110397
+     "webp": 604118,
+     "gif": 1141311,
+     "webm": 107688
     },
     "iso-left": {
-     "webp": 606166,
-     "gif": 1140573,
-     "webm": 109302
+     "webp": 556184,
+     "gif": 1083775,
+     "webm": 109011
     },
     "iso-right": {
-     "webp": 613986,
-     "gif": 1142768,
-     "webm": 108005
+     "webp": 565034,
+     "gif": 1047549,
+     "webm": 110451
     }
    }
   },
@@ -1470,40 +1429,40 @@
    "id": "empty",
    "title": "Empty",
    "tags": "box nothing no results empty state package cardboard",
-   "look": "an empty cardboard box with all four flaps open",
-   "move": "The flaps open, and the box hops and tips to show there is nothing inside.",
+   "look": "an open cardboard box with four loose flaps and nothing inside",
+   "move": "The flaps flutter open, and the box hops and tips to show there is nothing inside.",
    "files": {
-    "glb": 79592,
-    "blend": 135517,
-    "fbx": 257020,
-    "usdz": 43934,
-    "stl": 600084
+    "glb": 279956,
+    "blend": 341551,
+    "fbx": 419228,
+    "usdz": 139714,
+    "stl": 3282284
    },
    "anim": {
     "front": {
-     "webp": 435522,
-     "gif": 998333,
-     "webm": 116118
+     "webp": 417870,
+     "gif": 786588,
+     "webm": 120145
     },
     "left": {
-     "webp": 563722,
-     "gif": 1079564,
-     "webm": 129201
+     "webp": 546402,
+     "gif": 893327,
+     "webm": 133745
     },
     "right": {
-     "webp": 561504,
-     "gif": 1088886,
-     "webm": 121513
+     "webp": 546616,
+     "gif": 900087,
+     "webm": 126342
     },
     "iso-left": {
-     "webp": 541368,
-     "gif": 986314,
-     "webm": 120754
+     "webp": 581750,
+     "gif": 976285,
+     "webm": 137250
     },
     "iso-right": {
-     "webp": 537920,
-     "gif": 973021,
-     "webm": 113073
+     "webp": 563046,
+     "gif": 973585,
+     "webm": 127706
     }
    }
   },
@@ -1511,40 +1470,40 @@
    "id": "meeting",
    "title": "Meeting",
    "tags": "team people busts talk conversation speech bubble collaboration group discussion",
-   "look": "two colorful person busts beneath a small cream speech bubble",
-   "move": "The two busts bob in turn as their speech bubble pops.",
+   "look": "two people side by side under a big green speech bubble with three white dots",
+   "move": "The two people bob in turn as their speech bubble pops.",
    "files": {
-    "glb": 909100,
-    "blend": 640710,
-    "fbx": 919820,
-    "usdz": 310502,
-    "stl": 9298084
+    "glb": 595576,
+    "blend": 432285,
+    "fbx": 685900,
+    "usdz": 208521,
+    "stl": 6166884
    },
    "anim": {
     "front": {
-     "webp": 445140,
-     "gif": 690223,
-     "webm": 104273
+     "webp": 472348,
+     "gif": 682486,
+     "webm": 103868
     },
     "left": {
-     "webp": 424022,
-     "gif": 640254,
-     "webm": 92428
+     "webp": 435026,
+     "gif": 601366,
+     "webm": 89943
     },
     "right": {
-     "webp": 435500,
-     "gif": 656507,
-     "webm": 93483
+     "webp": 446964,
+     "gif": 596587,
+     "webm": 90998
     },
     "iso-left": {
-     "webp": 353738,
-     "gif": 590067,
-     "webm": 74321
+     "webp": 362096,
+     "gif": 563458,
+     "webm": 74443
     },
     "iso-right": {
-     "webp": 391990,
-     "gif": 629499,
-     "webm": 84817
+     "webp": 402702,
+     "gif": 573402,
+     "webm": 85174
     }
    }
   },
@@ -1552,40 +1511,81 @@
    "id": "arcade",
    "title": "Arcade",
    "tags": "game gaming play retro cabinet joystick pixels",
-   "look": "a purple arcade cabinet with a dark screen and a red joystick",
+   "look": "a purple arcade cabinet with a recessed screen, a pixel heart and a red joystick",
    "move": "The joystick wiggles, the buttons press and a pixel blinks.",
    "files": {
-    "glb": 313900,
-    "blend": 218663,
-    "fbx": 625404,
-    "usdz": 134385,
-    "stl": 2976884
+    "glb": 824720,
+    "blend": 657022,
+    "fbx": 1217788,
+    "usdz": 366035,
+    "stl": 8586484
    },
    "anim": {
     "front": {
-     "webp": 337208,
-     "gif": 1028860,
-     "webm": 50623
+     "webp": 346658,
+     "gif": 983819,
+     "webm": 45741
     },
     "left": {
-     "webp": 402048,
-     "gif": 1053426,
-     "webm": 62237
+     "webp": 437116,
+     "gif": 1018272,
+     "webm": 61203
     },
     "right": {
-     "webp": 386314,
-     "gif": 1014397,
-     "webm": 56407
+     "webp": 410156,
+     "gif": 988540,
+     "webm": 57149
     },
     "iso-left": {
-     "webp": 349818,
-     "gif": 972951,
-     "webm": 50925
+     "webp": 403294,
+     "gif": 908682,
+     "webm": 53596
     },
     "iso-right": {
-     "webp": 349412,
-     "gif": 925477,
-     "webm": 46525
+     "webp": 371732,
+     "gif": 875903,
+     "webm": 49555
+    }
+   }
+  },
+  {
+   "id": "coffee",
+   "title": "Coffee",
+   "tags": "cafe cup mug saucer drink espresso morning hot steam",
+   "look": "a round red coffee mug on a cream saucer with two curls of steam",
+   "move": "It gives a warm wiggle as the steam rises and sways.",
+   "files": {
+    "glb": 402688,
+    "blend": 424366,
+    "fbx": 477580,
+    "usdz": 168878,
+    "stl": 4348084
+   },
+   "anim": {
+    "front": {
+     "webp": 734434,
+     "gif": 940386,
+     "webm": 148323
+    },
+    "left": {
+     "webp": 641720,
+     "gif": 928450,
+     "webm": 118792
+    },
+    "right": {
+     "webp": 669290,
+     "gif": 935246,
+     "webm": 118021
+    },
+    "iso-left": {
+     "webp": 629660,
+     "gif": 1060788,
+     "webm": 94218
+    },
+    "iso-right": {
+     "webp": 626968,
+     "gif": 1095066,
+     "webm": 87551
     }
    }
   },
@@ -1593,40 +1593,81 @@
    "id": "event",
    "title": "Event",
    "tags": "party celebrate celebration confetti popper cone streamer fun launch",
-   "look": "a long purple party cone with a cream band, an open lilac rim and a small arc of confetti",
-   "move": "The cone squashes, then pops as confetti bursts out and settles into a colorful arc.",
+   "look": "a stout purple party popper with yellow bands, curling streamers and big confetti",
+   "move": "The cone squashes, then pops as streamers and confetti burst out and settle.",
    "files": {
-    "glb": 343764,
-    "blend": 316140,
-    "fbx": 497660,
-    "usdz": 143729,
-    "stl": 3074484
+    "glb": 375700,
+    "blend": 315692,
+    "fbx": 554460,
+    "usdz": 144191,
+    "stl": 3770484
    },
    "anim": {
     "front": {
-     "webp": 443802,
-     "gif": 497827,
-     "webm": 140803
+     "webp": 455918,
+     "gif": 432850,
+     "webm": 139867
     },
     "left": {
-     "webp": 451748,
-     "gif": 741451,
-     "webm": 119275
+     "webp": 491200,
+     "gif": 559881,
+     "webm": 136803
     },
     "right": {
-     "webp": 376866,
-     "gif": 440047,
-     "webm": 123868
+     "webp": 405002,
+     "gif": 415368,
+     "webm": 125296
     },
     "iso-left": {
-     "webp": 456510,
-     "gif": 966061,
-     "webm": 100725
+     "webp": 519670,
+     "gif": 781181,
+     "webm": 128768
     },
     "iso-right": {
-     "webp": 354366,
-     "gif": 467309,
-     "webm": 112831
+     "webp": 403766,
+     "gif": 433618,
+     "webm": 120444
+    }
+   }
+  },
+  {
+   "id": "send",
+   "title": "Send",
+   "tags": "send paper plane message share submit mail dm fly",
+   "look": "a folded white paper plane with a pale blue keel, nose up and to the right",
+   "move": "It pulls back, swooshes forward and up with a little bank, and settles to rest.",
+   "files": {
+    "glb": 395476,
+    "blend": 551760,
+    "fbx": 500076,
+    "usdz": 205450,
+    "stl": 5574884
+   },
+   "anim": {
+    "front": {
+     "webp": 302810,
+     "gif": 490616,
+     "webm": 89427
+    },
+    "left": {
+     "webp": 319722,
+     "gif": 500752,
+     "webm": 95324
+    },
+    "right": {
+     "webp": 288202,
+     "gif": 463237,
+     "webm": 77728
+    },
+    "iso-left": {
+     "webp": 347104,
+     "gif": 574573,
+     "webm": 97137
+    },
+    "iso-right": {
+     "webp": 307444,
+     "gif": 512100,
+     "webm": 76792
     }
    }
   }
@@ -1636,63 +1677,63 @@
    "id": "everything",
    "title": "Everything",
    "file": "zips/puffy-icons-everything.zip",
-   "bytes": 699492823,
+   "bytes": 594836209,
    "files": 1800
   },
   {
    "id": "front",
    "title": "Front",
    "file": "zips/puffy-icons-front.zip",
-   "bytes": 20475863,
+   "bytes": 20321872,
    "files": 200
   },
   {
    "id": "3-4-left",
    "title": "3/4 L",
    "file": "zips/puffy-icons-3-4-left.zip",
-   "bytes": 20719905,
+   "bytes": 20535777,
    "files": 200
   },
   {
    "id": "3-4-right",
    "title": "3/4 R",
    "file": "zips/puffy-icons-3-4-right.zip",
-   "bytes": 20239871,
+   "bytes": 20122558,
    "files": 200
   },
   {
    "id": "isometric-left",
    "title": "Isometric L",
    "file": "zips/puffy-icons-isometric-left.zip",
-   "bytes": 20078499,
+   "bytes": 20057840,
    "files": 200
   },
   {
    "id": "isometric-right",
    "title": "Isometric R",
    "file": "zips/puffy-icons-isometric-right.zip",
-   "bytes": 19094420,
+   "bytes": 19021873,
    "files": 200
   },
   {
    "id": "all-png",
    "title": "All PNGs",
    "file": "zips/puffy-icons-all-png.zip",
-   "bytes": 100608558,
+   "bytes": 100045140,
    "files": 1000
   },
   {
    "id": "animated",
    "title": "Animated",
    "file": "zips/puffy-icons-animated.zip",
-   "bytes": 294589909,
+   "bytes": 291722593,
    "files": 600
   },
   {
    "id": "3d",
    "title": "3D files",
    "file": "zips/puffy-icons-3d.zip",
-   "bytes": 304294356,
+   "bytes": 203075866,
    "files": 200
   }
  ]

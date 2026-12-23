@@ -84,25 +84,26 @@ curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
 - [Bolt](icon/bolt/): id `bolt`. A yellow lightning bolt with an orange edge. It zaps. Good for: lightning, fast, energy, power, flash.
 - [Chart](icon/chart/): id `chart`. A chart with three bars, in pink, yellow and green. The bars drop and grow back. Good for: bars, graph, stats, analytics, data.
 - [Idea](icon/bulb/): id `bulb`. A yellow light bulb with orange rays. The rays pop. Good for: idea, light, lamp, tip.
-- [Success](icon/success/): id `success`. A thick puffy green badge with a big white check. It pops up and the check gives a little bounce. Good for: check, done, complete, approved, yes, badge.
-- [Coffee](icon/coffee/): id `coffee`. A tall round red coffee cup with a small handle, cream saucer and two short steam curls. It gives a warm wiggle as the steam rises and sways. Good for: cafe, cup, mug, saucer, drink, espresso, morning, hot, steam.
-- [Failure](icon/failure/): id `failure`. A thick puffy red badge with a big white X. It pops up, shakes no and settles. Good for: error, failed, cancel, close, no, wrong, badge.
-- [Empty](icon/empty/): id `empty`. An empty cardboard box with all four flaps open. The flaps open, and the box hops and tips to show there is nothing inside. Good for: box, nothing, no, results, empty, state, package, cardboard.
-- [Meeting](icon/meeting/): id `meeting`. Two colorful person busts beneath a small cream speech bubble. The two busts bob in turn as their speech bubble pops. Good for: team, people, busts, talk, conversation, speech, bubble, collaboration, group, discussion.
-- [Arcade](icon/arcade/): id `arcade`. A purple arcade cabinet with a dark screen and a red joystick. The joystick wiggles, the buttons press and a pixel blinks. Good for: game, gaming, play, retro, cabinet, joystick, pixels.
-- [Event](icon/event/): id `event`. A long purple party cone with a cream band, an open lilac rim and a small arc of confetti. The cone squashes, then pops as confetti bursts out and settles into a colorful arc. Good for: party, celebrate, celebration, confetti, popper, cone, streamer, fun, launch.
+- [Success](icon/success/): id `success`. A thick green coin with a soft inner ring and a chunky white check. It pops up and the check gives a little bounce. Good for: check, done, complete, approved, yes, badge.
+- [Failure](icon/failure/): id `failure`. A thick red coin with a soft inner ring and a chunky white X. It pops up, shakes no and settles. Good for: error, failed, cancel, close, no, wrong, badge.
+- [Empty](icon/empty/): id `empty`. An open cardboard box with four loose flaps and nothing inside. The flaps flutter open, and the box hops and tips to show there is nothing inside. Good for: box, nothing, no, results, empty, state, package, cardboard.
+- [Meeting](icon/meeting/): id `meeting`. Two people side by side under a big green speech bubble with three white dots. The two people bob in turn as their speech bubble pops. Good for: team, people, busts, talk, conversation, speech, bubble, collaboration, group, discussion.
+- [Arcade](icon/arcade/): id `arcade`. A purple arcade cabinet with a recessed screen, a pixel heart and a red joystick. The joystick wiggles, the buttons press and a pixel blinks. Good for: game, gaming, play, retro, cabinet, joystick, pixels.
+- [Coffee](icon/coffee/): id `coffee`. A round red coffee mug on a cream saucer with two curls of steam. It gives a warm wiggle as the steam rises and sways. Good for: cafe, cup, mug, saucer, drink, espresso, morning, hot, steam.
+- [Event](icon/event/): id `event`. A stout purple party popper with yellow bands, curling streamers and big confetti. The cone squashes, then pops as streamers and confetti burst out and settle. Good for: party, celebrate, celebration, confetti, popper, cone, streamer, fun, launch.
+- [Send](icon/send/): id `send`. A folded white paper plane with a pale blue keel, nose up and to the right. It pulls back, swooshes forward and up with a little bank, and settles to rest. Good for: send, paper, plane, message, share, submit, mail, dm, fly.
 
 ## Packs
 
-- [Everything](zips/puffy-icons-everything.zip): 1,800 files, 699 MB
+- [Everything](zips/puffy-icons-everything.zip): 1,800 files, 595 MB
 - [Front](zips/puffy-icons-front.zip): 200 files, 20 MB
 - [3/4 L](zips/puffy-icons-3-4-left.zip): 200 files, 21 MB
 - [3/4 R](zips/puffy-icons-3-4-right.zip): 200 files, 20 MB
 - [Isometric L](zips/puffy-icons-isometric-left.zip): 200 files, 20 MB
 - [Isometric R](zips/puffy-icons-isometric-right.zip): 200 files, 19 MB
-- [All PNGs](zips/puffy-icons-all-png.zip): 1,000 files, 101 MB
-- [Animated](zips/puffy-icons-animated.zip): 600 files, 295 MB
-- [3D files](zips/puffy-icons-3d.zip): 200 files, 304 MB
+- [All PNGs](zips/puffy-icons-all-png.zip): 1,000 files, 100 MB
+- [Animated](zips/puffy-icons-animated.zip): 600 files, 292 MB
+- [3D files](zips/puffy-icons-3d.zip): 200 files, 203 MB
 
 ## More
 
