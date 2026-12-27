@@ -53,7 +53,9 @@ def update_packs(data):
 def pack_labels(text,data):
     # Only rewrite labels on links to packs; don't touch any icon metadata.
     for p in data['packs']:
-        pat=r'(<a\b[^>]*href="(?:\.\./\.\./)?'+re.escape(p['file'])+r'"[^>]*>.*?<small>)(.*?)(</small>)'
+        # "Everything" goes through Gumroad (name a price, or $0), the smaller packs are direct zips.
+        href=r'https://pablostanley\.gumroad\.com/l/puffy-3d-icons' if p['id']=='everything' else r'(?:\.\./\.\./)?'+re.escape(p['file'])
+        pat=r'(<a\b[^>]*href="'+href+r'"[^>]*>.*?<small>)(.*?)(</small>)'
         def sub(m):
             label=f"{p['files']:,} files, {size(p['bytes'])}" if 'files,' in m[2] else size(p['bytes'])
             return m[1]+label+m[3]

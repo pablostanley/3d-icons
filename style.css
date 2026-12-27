@@ -158,6 +158,12 @@ main > section { padding-inline: var(--m) }
 .pack .arrow { position: absolute; right: 26px; bottom: 34px; color: var(--sub); transition: color .2s, transform .35s var(--bounce) }
 @media (hover: hover) { a.pack:hover { background: var(--tile-up) } a.pack:hover .arrow { color: var(--ink); transform: translateY(3px) } }
 
+.more { padding-top: clamp(88px, 11vw, 170px) }
+.more-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.4vw, 36px) var(--g); margin: 30px 0 18px }
+.more-grid a { display: block; font-size: clamp(17px, 1.5vw, 22px); font-weight: 600 }
+.more-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: clamp(20px, 2.1vw, 34px); margin-bottom: 12px; transition: transform .35s var(--bounce) }
+@media (hover: hover) { .more-grid a:hover img { transform: scale(1.03) } }
+
 footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 28px; padding: clamp(72px, 9vw, 130px) var(--m) clamp(48px, 5vw, 72px) }
 footer p { font-size: clamp(22px, 2vw, 28px); font-weight: 600 }
 footer .by, footer .rights { flex-basis: 100%; font-size: 18px; font-weight: 400; line-height: 1.5; color: var(--sub) } footer .by { margin-top: 18px; color: var(--ink) } footer p .link { display: inline; color: var(--ink) }
@@ -263,7 +269,7 @@ footer .by, footer .rights { flex-basis: 100%; font-size: 18px; font-weight: 400
   .stuck #wall-angles { background: var(--bg) }
   .search { width: 100%; margin-bottom: 18px }
   .icons .angles { display: flex } .icons .angles label { flex: 1; padding: 0 12px 0 8px }
-  .pack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .pack-grid, .more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .detail { padding: 0 12px 28px; display: none; grid-template-columns: minmax(0, 1fr) auto; align-content: start; gap: 28px 0; overflow: auto; overscroll-behavior: contain }
   .stage { grid-row: 2; height: min(54dvh, 88vw); border-radius: 36px; touch-action: pan-y; margin-top: -28px }
   .stage, .side > * { grid-column: 1 / -1 } .side > section { padding: 0 8px }

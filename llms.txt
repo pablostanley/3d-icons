@@ -109,5 +109,6 @@ curl -O https://3d-icons.pablostanley.com/png/right/256/heart.png
 
 - [The list as JSON](data.json): every icon with its id, words, formats and file sizes
 - [License](LICENSE.txt): CC0 1.0, the full text
+- [Other illustrations by Pablo Stanley](https://pablostanley.com/illustrations)
 - [Pablo Stanley on Substack](https://pablostanley.substack.com/)
 - [Pablo Stanley on Twitter](https://x.com/pablostanley)
