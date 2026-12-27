@@ -217,6 +217,7 @@ function wall() {
 }
 
 // ---------- packs ----------
+const GUMROAD = 'https://pablostanley.gumroad.com/l/puffy-3d-icons'; // gumroad.js opens these links in a dialog on the page
 function packs() {
   const grid = $('#pack-grid'); grid.replaceChildren();
   const all = D.icons, taste3 = { 'all-png': ['camera'], animated: ['bulb', 'clock', 'gift'] }, at = k => all[(k * 11 + 3) % all.length];
@@ -225,7 +226,7 @@ function packs() {
   D.packs.forEach((p, k) => {
     if (k === 0) {
       const toys = all.map(i => new Toy(i, D.views.some(v => v.id === 'left') ? 'left' : view, true)), heap = el('div', { class: 'heap', 'aria-hidden': 'true' }, ...toys.map(t => t.el));
-      const box = el('article', { class: 'tile pack-all' }, el('div', { class: 'pack-text' }, el('h3', { textContent: p.title }), el('p', { textContent: p.files ? `${p.files.toLocaleString('en')} files in one zip` : 'One zip' }), p.bytes ? el('a', { class: 'btn', href: ROOT + p.file, download: '' }, el('span', { textContent: 'Download' }), el('small', { textContent: weight(p.bytes) })) : el('p', { class: 'quiet', textContent: 'Not ready yet' })), heap);
+      const box = el('article', { class: 'tile pack-all' }, el('div', { class: 'pack-text' }, el('h3', { textContent: p.title }), el('p', { textContent: p.files ? `${p.files.toLocaleString('en')} files in one zip` : 'One zip' }), p.bytes ? el('a', { class: 'btn', href: GUMROAD }, el('span', { textContent: 'Download' }), el('small', { textContent: weight(p.bytes) })) : el('p', { class: 'quiet', textContent: 'Not ready yet' })), heap);
       grid.append(box); crowd(box, () => toys, () => D.views.some(v => v.id === 'left') ? 'left' : view); return;
     }
     const v = D.views.find(x => x.title === p.title)?.id, three = [0, 1, 2].map(n => icon(taste3[p.id]?.[n]) || at(k * 3 + n)), toys = [];
@@ -238,7 +239,7 @@ function packs() {
     grid.append(a);
     if (p.id === 'animated') new IntersectionObserver(([e], o) => { clearInterval(o.beat); if (e.isIntersecting) { let n = 0; o.beat = setInterval(() => document.hidden || toys[n++ % toys.length].hop(.9), 620) } }).observe(a);
   });
-  const e = D.packs[0], b = $('#get-all'); if (e?.bytes) { b.href = ROOT + e.file; b.download = ''; $('small', b).textContent = weight(e.bytes); b.hidden = false } else { $('.pitch-do').classList.add('only-link'); $('.pitch-do .link').textContent = 'See the packs' }
+  const e = D.packs[0], b = $('#get-all'); if (e?.bytes) { b.href = GUMROAD; $('small', b).textContent = weight(e.bytes); b.hidden = false } else { $('.pitch-do').classList.add('only-link'); $('.pitch-do .link').textContent = 'See the packs' }
 }
 
 // ---------- one icon, up close ----------
